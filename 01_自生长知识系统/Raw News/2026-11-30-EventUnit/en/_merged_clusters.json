@@ -330,7 +330,7 @@
     {
       "event_id": "EVT-20261130-000041",
       "event_title": "Grasping the foundation of news work",
-      "event_reason": "Cluster 11 and Cluster 18 refer to the same editorial on media principles (Cluster 18 is a duplicate/variant appearance on Page 04). This constitutes the same specific article/event.",
+      "event_reason": "Cluster 11和18均指向同一篇关于新闻工作基础的社论，18仅为不同版面或变体，属于同一现实世界事件（同一篇报道）。",
       "article_indexes": [
         45,
         52
@@ -1120,8 +1120,8 @@
     },
     {
       "event_id": "EVT-20261130-000137",
-      "event_title": "曼城阿森纳平局",
-      "event_reason": "Cluster 17和Cluster 28均涉及曼城与阿森纳的比赛结果及其后续报道，属于同一具体现实事件",
+      "event_title": "阿森纳 vs 曼城比赛",
+      "event_reason": "Cluster 17 (EVT-20261130-000137) 和 Cluster 28 (EVT-20261130-000148) 均指代阿森纳与曼城之间的同一场足球比赛及其后续报道。",
       "article_indexes": [
         171,
         182,
@@ -1711,48 +1711,96 @@
     },
     {
       "event_id": "EVT-20261130-000211",
-      "event_title": "Unrelated Events",
-      "event_reason": "These clusters represent distinct, unrelated real-world events: a book publication, political trend analysis, a crime arrest, a sports contract, international political decisions, a court meeting, a trade policy, a government deal breakdown, election results, a referendum, a conflict statement, a party dispute, market movements, a school violence incident, a financial policy, a movie release, a legal dispute, a natural disaster, and various economic/weather reports.",
+      "event_title": "New translation of Kenji Miyazawa's classic",
+      "event_reason": "Publication of a new translated book.",
       "article_indexes": [
-        251,
-        252,
-        253,
-        254,
-        255,
-        256,
-        257,
-        258,
-        259,
-        260,
-        261,
-        263,
-        264,
-        265,
-        266,
-        267,
-        269,
-        270,
-        272,
-        273,
-        275,
-        276,
-        277,
-        278,
-        279,
-        281,
-        286,
-        289,
-        290,
-        291,
-        292,
-        293,
-        294
+        251
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000212",
+      "event_title": "Spain's far right goes mainstream",
+      "event_reason": "Political trend analysis of Spain's far right.",
+      "article_indexes": [
+        252
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000213",
+      "event_title": "Suspect arrested after Tokyo stabbing",
+      "event_reason": "Arrest of a suspect in a specific Tokyo crime.",
+      "article_indexes": [
+        253
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000214",
+      "event_title": "Shota Imanaga agrees to contract with Rangers",
+      "event_reason": "Shota Imanaga signing a new soccer contract.",
+      "article_indexes": [
+        254
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000215",
+      "event_title": "Israel to allow foreign peacekeepers in Gaza",
+      "event_reason": "Political decision by Israel regarding peacekeepers in Gaza.",
+      "article_indexes": [
+        255
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000216",
+      "event_title": "ICC meets under U.S. sanctions",
+      "event_reason": "International Criminal Court's session amid geopolitical tension.",
+      "article_indexes": [
+        256
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000217",
+      "event_title": "U.S. to tighten chip controls on China",
+      "event_reason": "New U.S. policy statement regarding semiconductor exports.",
+      "article_indexes": [
+        257
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000218",
+      "event_title": "Eisenkot and Netanyahu halt unity government deal",
+      "event_reason": "Breakdown of a specific political agreement in Israel.",
+      "article_indexes": [
+        258
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000219",
+      "event_title": "Spain's Sanchez defeated in election",
+      "event_reason": "Outcome of Spanish general elections.",
+      "article_indexes": [
+        259
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000220",
+      "event_title": "Switzerland votes to ease weapons exports",
+      "event_reason": "Result of a specific Swiss referendum.",
+      "article_indexes": [
+        260
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000221",
+      "event_title": "Yemen war can end if Houthis negotiate",
+      "event_reason": "Public statement regarding the Yemen conflict.",
+      "article_indexes": [
+        261
       ]
     },
     {
       "event_id": "EVT-20261130-000222",
-      "event_title": "Kim Jong-un to Visit China and South Korea's Response",
-      "event_reason": "All three clusters report on the specific event of North Korean leader Kim Jong-un's state visit to China and the related diplomatic response/monitoring by the South Korean presidential office.",
+      "event_title": "Kim Jong-un's Visit to China",
+      "event_reason": "Clusters 12 and 20 both report on the specific diplomatic event of Kim Jong-un's state visit to China. Cluster 17 (Pres. Office Monitoring) is the direct official logistical response to this specific visit event, making them part of the same ongoing real-world incident coverage.",
       "article_indexes": [
         262,
         268,
@@ -1761,11 +1809,118 @@
       ]
     },
     {
+      "event_id": "EVT-20261130-000223",
+      "event_title": "Choi's Suspension Exposes Factional Rift",
+      "event_reason": "Internal political controversy within a specific party.",
+      "article_indexes": [
+        263
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000224",
+      "event_title": "KOSPI Jumps over 4% Intraday",
+      "event_reason": "Cluster 12报告KOSPI盘中上涨超4%并触发熔断，Cluster 19报告KOSPI开盘上涨1.98%。虽然具体数值和时间点（开盘vs盘中高点/触发机制）有差异，但通常报道同一日KOSPI指数的整体强劲上涨行情。考虑到“具体事件”的严格性，若视为同一日的同一市场表现事件（当日KOSPI大涨），则合并。然而，Cluster 12明确提及“triggering an index mechanism”（触发熔断/侧车机制），而Cluster 19仅为“opens up”（开盘上涨）。若两者描述的是同一次市场异动过程中的不同阶段，可视为同一事件。但若视为两个独立的数据点，则分开。通常新闻归并中，同一日的同一指数重大波动视为同一事件。",
+      "article_indexes": [
+        264,
+        275
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000225",
+      "event_title": "Stabbing at Sejong Middle School",
+      "event_reason": "Duplicate reports of a specific violent incident at a school.",
+      "article_indexes": [
+        265,
+        267
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000226",
+      "event_title": "Firms to Increase Contributions to Stabilization Fund",
+      "event_reason": "Policy announcement regarding financial market stability.",
+      "article_indexes": [
+        266
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000228",
+      "event_title": "‘White Blast’ Tops Box Office",
+      "event_reason": "Weekly movie box office results.",
+      "article_indexes": [
+        269
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000229",
+      "event_title": "Minister Won't Exercise Command over Indictments",
+      "event_reason": "Legal/political dispute over presidential immunity.",
+      "article_indexes": [
+        270
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000234",
+      "event_title": "Housing Prices Drop in Key Areas",
+      "event_reason": "The article reports on the sharp drop in housing prices in key areas, which is a specific event not shared with other articles.",
+      "article_indexes": [
+        272
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000235",
+      "event_title": "Gas and Diesel Prices Slide",
+      "event_reason": "The article reports on the decline in gas and diesel prices, which is a specific event not shared with other articles.",
+      "article_indexes": [
+        273
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000237",
+      "event_title": "Industrial Output, Retail Sales, Facility Investment Fall in October",
+      "event_reason": "The article reports on a decline in various economic indicators in October, which is a specific event not shared with other articles.",
+      "article_indexes": [
+        276
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000238",
+      "event_title": "Income Falls, Hagwon Spending Rises for Households",
+      "event_reason": "The article discusses a specific trend in household income and spending, not shared with other articles.",
+      "article_indexes": [
+        277
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000239",
+      "event_title": "Lee Yong-cheol Appointed as Justice Minister",
+      "event_reason": "The article reports on the appointment of Lee Yong-cheol as Justice Minister, which is a specific event not shared with other articles.",
+      "article_indexes": [
+        278
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000240",
+      "event_title": "Weather Forecast: Clear Skies in the South",
+      "event_reason": "The article provides a weather forecast for specific regions, not shared with other articles.",
+      "article_indexes": [
+        279
+      ]
+    },
+    {
       "event_id": "EVT-20261130-000241",
       "event_title": "Vessel Collision Near Incheon",
       "event_reason": "The article reports on a vessel collision and subsequent search for a missing sailor, which is a specific event not shared with other articles.",
       "article_indexes": [
         280
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000232",
+      "event_title": "Drone Attack in Kaluga Region",
+      "event_reason": "Both articles discuss a drone attack in Kaluga region causing casualties.",
+      "article_indexes": [
+        281,
+        290
       ]
     },
     {
@@ -1801,6 +1956,15 @@
       ]
     },
     {
+      "event_id": "EVT-20261130-000231",
+      "event_title": "Magnitude 7.5 Alaska Earthquake",
+      "event_reason": "Both articles report on the same event: a magnitude 7.5 earthquake off Alaska and associated tsunami warnings.",
+      "article_indexes": [
+        286,
+        289
+      ]
+    },
+    {
       "event_id": "EVT-20261130-000246",
       "event_title": "Football Fans Face Bans",
       "event_reason": "The article reports on football fans facing bans, which is a specific event not shared with other articles.",
@@ -1814,6 +1978,17 @@
       "event_reason": "The article reports on a court hearing in Pattaya for a murder case involving Russian citizens, which is a specific event not shared with other articles.",
       "article_indexes": [
         288
+      ]
+    },
+    {
+      "event_id": "EVT-20261130-000233",
+      "event_title": "Russian Attacks in Ukraine",
+      "event_reason": "All these articles report on the Russian attack in Ukraine.",
+      "article_indexes": [
+        291,
+        292,
+        293,
+        294
       ]
     },
     {
@@ -2214,5 +2389,5 @@
       ]
     }
   ],
-  "saved_at": "2026-11-30T14:40:14.020159+08:00"
+  "saved_at": "2026-11-30T21:38:38.887935+08:00"
 }
