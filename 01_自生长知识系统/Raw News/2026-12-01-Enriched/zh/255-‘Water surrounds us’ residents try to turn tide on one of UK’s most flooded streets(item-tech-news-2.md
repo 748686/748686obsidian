@@ -1,0 +1,50 @@
+---
+title: "[‘Water surrounds us’: residents try to turn tide on one of UK’s most flooded streets](#item-tech-news-250) ⭐️ ?/10"
+date: 2026-12-01
+type: "news"
+source: "news.google.com"
+source_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUVEU2puaUNFUk1XOXBROG9MSnNCd2lqc2plRjg5d3Vmcm9hV2MxYTFYUkt2LUVEUW9lYkdnYmt6VzA0RWxDazhnbDNmS3VZdVh4aDA4QmZweWtYc2ZzYXV3WTBWYy1rZlNHQ1VEYUotLUh0aXdVNEZOVmJPNjhNSzVkV3MzYU1YTW9PY1FNa1lrcEFoX3NPS3dBY2pycTRpMFh1ZEx1SjQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+language: "zh"
+horizon_score: null
+source_status: "fetched"
+content_status: "partial"
+search_method: "rss"
+match_score: 0.8421
+ai_status: "pending"
+original_title: "Google News"
+author: ""
+---
+
+# [‘Water surrounds us’: residents try to turn tide on one of UK’s most flooded streets](#item-tech-news-250) ⭐️ ?/10
+
+## Horizon 摘要
+
+# [‘Water surrounds us’: residents try to turn tide on one of UK’s most flooded streets](#item-tech-news-250) ⭐️ ?/10
+
+## Horizon 摘要
+
+Horizon 日报中未提供该条目的完整正文。
+
+## 原文信息
+
+- Source: Unknown
+- Original URL: 未从 Horizon 日报中找到
+
+## AI处理状态
+
+等待后续 AI 二次处理及 27 Skills 分析。
+
+## 原文信息
+
+- Source: news.google.com
+- Original URL: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUVEU2puaUNFUk1XOXBROG9MSnNCd2lqc2plRjg5d3Vmcm9hV2MxYTFYUkt2LUVEUW9lYkdnYmt6VzA0RWxDazhnbDNmS3VZdVh4aDA4QmZweWtYc2ZzYXV3WTBWYy1rZlNHQ1VEYUotLUh0aXdVNEZOVmJPNjhNSzVkV3MzYU1YTW9PY1FNa1lrcEFoX3NPS3dBY2pycTRpMFh1ZEx1SjQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Original Title: Google News
+- Description: Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.
+
+## 原文正文
+
+Google News
+
+## AI 处理状态
+
+等待 27 Skills 进行后续处理。
