@@ -1,0 +1,51 @@
+---
+title: "[Li Auto&\\\\#x27;s Changzhou Base Leverages Digital Supply Chain to Assemble 10,000 Parts in 4 Hours](#item-tech-news-5) ⭐️"
+date: 2026-12-23
+type: "news"
+source: "Unknown"
+source_url: ""
+language: "en"
+horizon_score: 4.0
+source_status: "unresolved"
+content_status: "horizon_summary_only"
+search_method: "rss+agnes_api"
+match_score: 0.0
+ai_status: "pending"
+original_title: ""
+author: ""
+---
+
+# [Li Auto&\\#x27;s Changzhou Base Leverages Digital Supply Chain to Assemble 10,000 Parts in 4 Hours](#item-tech-news-5) ⭐️
+
+## Horizon 摘要
+
+# [Li Auto&\#x27;s Changzhou Base Leverages Digital Supply Chain to Assemble 10,000 Parts in 4 Hours](#item-tech-news-5) ⭐️
+
+## Horizon Summary
+
+The Horizon digest did not provide a full body for this item.
+
+## 原文信息
+
+- Source: Unknown
+- Original URL: 未从 Horizon 日报中找到
+
+## AI处理状态
+
+等待后续 AI 二次处理及 27 Skills 分析。
+
+## 原文信息
+
+- Source: Unknown
+- Original URL: 未找到可信原文
+
+## 原文获取状态
+
+当前没有找到可信的原始文章。
+
+Horizon 摘要不会被视为原文。
+
+
+## AI 处理状态
+
+等待 27 Skills 进行后续处理。
