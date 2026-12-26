@@ -1,0 +1,2627 @@
+{
+  "version": "6.5.3",
+  "date": "2026-12-26",
+  "language": "en",
+  "clusters": [
+    {
+      "cluster_id": "EVT-20261226-000001",
+      "local_cluster_id": "C001",
+      "event_title": "中国芯片走私与美国封锁措施",
+      "event_reason": "两篇文章共同探讨了美国芯片禁令对中美AI竞争的影响，及中国获取芯片的相关动态。",
+      "article_indexes": [
+        6,
+        7
+      ],
+      "batch_identifier": 1,
+      "member_cluster_ids": [
+        "EVT-20261226-000001"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 1"
+    },
+    {
+      "cluster_id": "EVT-20261226-000002",
+      "local_cluster_id": "C002",
+      "event_title": "俄罗斯对乌克兰的军事行动",
+      "event_reason": "两篇文章都涉及俄罗斯在停火后对乌克兰的打击及相关的军事事件。",
+      "article_indexes": [
+        29,
+        30
+      ],
+      "batch_identifier": 1,
+      "member_cluster_ids": [
+        "EVT-20261226-000002"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 1"
+    },
+    {
+      "cluster_id": "EVT-20261226-000003",
+      "local_cluster_id": "C003",
+      "event_title": "单独事件",
+      "event_reason": "这些文章无法确定属于同一具体事件。",
+      "article_indexes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "batch_identifier": 1,
+      "member_cluster_ids": [
+        "EVT-20261226-000003"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 1"
+    },
+    {
+      "cluster_id": "EVT-20261226-000004",
+      "local_cluster_id": "C001",
+      "event_title": "无法确定具体事件的独立新闻项",
+      "event_reason": "所有文章缺乏足够详细的内容或上下文来确定它们属于同一个具体现实事件，因此根据规则单独归类。",
+      "article_indexes": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "batch_identifier": 2,
+      "member_cluster_ids": [
+        "EVT-20261226-000004"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 2"
+    },
+    {
+      "cluster_id": "EVT-20261226-000005",
+      "local_cluster_id": "C001",
+      "event_title": "2027年中国经济工作规划报道",
+      "event_reason": "关于推动经济向新向优向好发展的独立经济报道",
+      "article_indexes": [
+        61
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000005"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000006",
+      "local_cluster_id": "C002",
+      "event_title": "玛雅腹地铁路贯通",
+      "event_reason": "关于现代化铁路贯通玛雅文明腹地的独立基建报道",
+      "article_indexes": [
+        62
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000006"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000007",
+      "local_cluster_id": "C003",
+      "event_title": "动荡世界中的稳定性评论",
+      "event_reason": "关于守正笃行做动荡世界定盘星的独立政论",
+      "article_indexes": [
+        63
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000007"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000008",
+      "local_cluster_id": "C004",
+      "event_title": "人工智能向善发展倡议",
+      "event_reason": "关于携手促进人工智能向上向善发展的独立科技/伦理报道",
+      "article_indexes": [
+        64
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000008"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000009",
+      "local_cluster_id": "C005",
+      "event_title": "冰雪消费活力报道",
+      "event_reason": "关于以冰雪为媒展现中国消费新活力的独立文旅报道",
+      "article_indexes": [
+        65
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000009"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000010",
+      "local_cluster_id": "C006",
+      "event_title": "中国制造业充裕供给解读",
+      "event_reason": "关于从充裕供给角度理解中国制造业发展的独立经济分析",
+      "article_indexes": [
+        66
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000010"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000011",
+      "local_cluster_id": "C007",
+      "event_title": "05版责编信息",
+      "event_reason": "新闻版面责任编辑信息",
+      "article_indexes": [
+        67
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000011"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000012",
+      "local_cluster_id": "C008",
+      "event_title": "AI数学家与人类数学家对比",
+      "event_reason": "关于AI数学家对领域影响的独立科技前沿报道",
+      "article_indexes": [
+        68
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000012"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000013",
+      "local_cluster_id": "C009",
+      "event_title": "中国AIGC学术出版指南更新",
+      "event_reason": "关于中国更新AIGC学术出版指南的独立政策/科技报道",
+      "article_indexes": [
+        69
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000013"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000014",
+      "local_cluster_id": "C010",
+      "event_title": "蜂王养成机制科普",
+      "event_reason": "关于蜜蜂成王秘密的独立科普报道",
+      "article_indexes": [
+        70
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000014"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000015",
+      "local_cluster_id": "C011",
+      "event_title": "中国商业航天测试平台清单发布",
+      "event_reason": "关于中国发布首个商业航天公共测试平台清单的独立航天政策",
+      "article_indexes": [
+        71
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000015"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000016",
+      "local_cluster_id": "C012",
+      "event_title": "大脑知识地图绘制科普",
+      "event_reason": "关于高效绘制大脑知识地图的独立科普报道",
+      "article_indexes": [
+        72
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000016"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000017",
+      "local_cluster_id": "C013",
+      "event_title": "贵州西部生态演化史重建",
+      "event_reason": "关于科学家重建贵州西部3400年生态史的独立科研报道",
+      "article_indexes": [
+        73
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000017"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000018",
+      "local_cluster_id": "C014",
+      "event_title": "06版责编信息",
+      "event_reason": "新闻版面责任编辑信息",
+      "article_indexes": [
+        74
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000018"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000019",
+      "local_cluster_id": "C015",
+      "event_title": "杭州临平AI+产业激活",
+      "event_reason": "关于杭州临平推进AI+激活新质生产力的独立地方产业报道",
+      "article_indexes": [
+        75
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000019"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000020",
+      "local_cluster_id": "C016",
+      "event_title": "策展与世界对话",
+      "event_reason": "关于以策展为桥从本土出发与世界对话的独立文化报道",
+      "article_indexes": [
+        76
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000020"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000021",
+      "local_cluster_id": "C017",
+      "event_title": "出行路上邂逅美",
+      "event_reason": "关于出行途中审美体验的独立文化/生活报道",
+      "article_indexes": [
+        77
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000021"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000022",
+      "local_cluster_id": "C018",
+      "event_title": "画作九阳消寒解读",
+      "event_reason": "关于在画中感受九阳消寒的独立艺术解读",
+      "article_indexes": [
+        78
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000022"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000023",
+      "local_cluster_id": "C019",
+      "event_title": "百工造物到数字创生",
+      "event_reason": "关于从百工造物到数字创生的独立文化/科技报道",
+      "article_indexes": [
+        79
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000023"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000024",
+      "local_cluster_id": "C020",
+      "event_title": "图片报道",
+      "event_reason": "通用图片报道栏目",
+      "article_indexes": [
+        80
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000024"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000025",
+      "local_cluster_id": "C021",
+      "event_title": "题刻填色艺术探讨",
+      "event_reason": "关于题刻填色并非简单化妆的独立艺术评论",
+      "article_indexes": [
+        81
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000025"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000026",
+      "local_cluster_id": "C022",
+      "event_title": "现代父母与哈利波特困境",
+      "event_reason": "关于现代父母面对哈利波特系列教育困境的独立文化/教育报道",
+      "article_indexes": [
+        82
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000026"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000027",
+      "local_cluster_id": "C023",
+      "event_title": "教皇圣诞致辞",
+      "event_reason": "教皇利奥在圣诞期间发表关于重发现生命意义的讲话",
+      "article_indexes": [
+        83
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000027"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000028",
+      "local_cluster_id": "C024",
+      "event_title": "Hot Frosty剧本创作故事",
+      "event_reason": "关于恐怖电影编剧转型创作Hot Frosty电影的独立娱乐报道",
+      "article_indexes": [
+        84
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000028"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000029",
+      "local_cluster_id": "C025",
+      "event_title": "一战圣诞休战足球赛",
+      "event_reason": "回顾西线战场圣诞休战期间足球赛的独立历史回顾",
+      "article_indexes": [
+        85
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000029"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000030",
+      "local_cluster_id": "C026",
+      "event_title": "DOJ索取德州选民信息",
+      "event_reason": "美国司法部索取得克萨斯州选民个人信息的独立法律/政治事件",
+      "article_indexes": [
+        86
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000030"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000031",
+      "local_cluster_id": "C027",
+      "event_title": "波特兰罐头收集者",
+      "event_reason": "关于波特兰一位善良居民收集罐头帮助邻居的独立社会故事",
+      "article_indexes": [
+        87
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000031"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000032",
+      "local_cluster_id": "C028",
+      "event_title": "华盛顿邮报节日测验发布",
+      "event_reason": "华盛顿邮报发布交互式节日传说测验的独立媒体内容",
+      "article_indexes": [
+        88
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000032"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000033",
+      "local_cluster_id": "C029",
+      "event_title": "柏林墙圣诞开放回顾",
+      "event_reason": "回顾柏林墙倒塌时圣诞期间允许短暂团聚的独立历史回顾",
+      "article_indexes": [
+        89
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000033"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000034",
+      "local_cluster_id": "C030",
+      "event_title": "圣诞贺卡收件人故事",
+      "event_reason": "关于一位75岁人士在孩童时收到50万张圣诞贺卡的故事",
+      "article_indexes": [
+        90
+      ],
+      "batch_identifier": 3,
+      "member_cluster_ids": [
+        "EVT-20261226-000034"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 3"
+    },
+    {
+      "cluster_id": "EVT-20261226-000035",
+      "local_cluster_id": "C001",
+      "event_title": "Elizabeth Holmes Thymefit Concept Review",
+      "event_reason": "Review of Elizabeth Holmes's former Thymefit concept.",
+      "article_indexes": [
+        91
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000035"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000036",
+      "local_cluster_id": "C002",
+      "event_title": "Retinal Detachment Health Warning",
+      "event_reason": "First-person account of ignoring retinal detachment signs.",
+      "article_indexes": [
+        92
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000036"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000037",
+      "local_cluster_id": "C003",
+      "event_title": "DOJ Investigation into Robert Garcia",
+      "event_reason": "DOJ exposes Rep. Robert Garcia's claims regarding Epstein files.",
+      "article_indexes": [
+        93
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000037"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000038",
+      "local_cluster_id": "C004",
+      "event_title": "Canseco and Rocker Social Media Feud",
+      "event_reason": "Online argument between baseball legends Canseco and Rocker.",
+      "article_indexes": [
+        94
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000038"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000039",
+      "local_cluster_id": "C005",
+      "event_title": "Father-Son NBA Christmas Match",
+      "event_reason": "LeBron and Bronny James playing against each other on Christmas.",
+      "article_indexes": [
+        95
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000039"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000040",
+      "local_cluster_id": "C006",
+      "event_title": "Scotland School Guidance Controversy",
+      "event_reason": "Warning that new Scottish school guidance may exclude Christmas carols.",
+      "article_indexes": [
+        96
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000040"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000041",
+      "local_cluster_id": "C007",
+      "event_title": "Bills Beat Broncos Christmas Game",
+      "event_reason": "Bills come back to defeat Broncos for AFC top seed.",
+      "article_indexes": [
+        97
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000041"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000042",
+      "local_cluster_id": "C008",
+      "event_title": "Steelers Coach Mike McCarthy Criticism",
+      "event_reason": "Public demand to fire Steelers coach Mike McCarthy.",
+      "article_indexes": [
+        98
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000042"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000043",
+      "local_cluster_id": "C009",
+      "event_title": "US-Cuba Military Tensions",
+      "event_reason": "Escalating military tension with US warships heading to Cuba, air-raid drills, and downgraded diplomatic ties.",
+      "article_indexes": [
+        99,
+        102,
+        118
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000043"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000044",
+      "local_cluster_id": "C010",
+      "event_title": "Texas Highway Shooting Detention",
+      "event_reason": "911 caller detained after finding a woman shot dead on a Texas highway.",
+      "article_indexes": [
+        100
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000044"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000045",
+      "local_cluster_id": "C011",
+      "event_title": "Russia Massive Military Draft",
+      "event_reason": "Putin orders a large-scale military draft for 2027.",
+      "article_indexes": [
+        101
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000045"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000046",
+      "local_cluster_id": "C012",
+      "event_title": "Packers vs Bears Christmas Game",
+      "event_reason": "Coverage of the Packers-Bears game, including player injuries, officiating controversies, and Bears' playoff qualification.",
+      "article_indexes": [
+        103,
+        105,
+        106
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000046"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000047",
+      "local_cluster_id": "C013",
+      "event_title": "Celtics Beat Heat Christmas Game",
+      "event_reason": "Boston Celtics defeat Miami Heat in a Christmas Day match.",
+      "article_indexes": [
+        104
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000047"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000048",
+      "local_cluster_id": "C014",
+      "event_title": "Former Nickelodeon Star Confessions",
+      "event_reason": "Child actor discusses quitting to use drugs and lack of adult supervision.",
+      "article_indexes": [
+        107
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000048"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000049",
+      "local_cluster_id": "C015",
+      "event_title": "ICE Seattle Arrest Ruling",
+      "event_reason": "Federal judge rules ICE violated rights in a viral Seattle airport arrest.",
+      "article_indexes": [
+        108
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000049"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000050",
+      "local_cluster_id": "C016",
+      "event_title": "Serena Williams AI Project Backlash",
+      "event_reason": "Serena Williams faces social media criticism over her AI agent plans.",
+      "article_indexes": [
+        109
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000050"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000051",
+      "local_cluster_id": "C017",
+      "event_title": "Spurs Beat Knicks Christmas Game",
+      "event_reason": "San Antonio Spurs win against New York Knicks to extend their record.",
+      "article_indexes": [
+        110
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000051"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000052",
+      "local_cluster_id": "C018",
+      "event_title": "Miss America 2027 Profile",
+      "event_reason": "Ex-Rockette crowned Miss America shares her story of faith and recovery.",
+      "article_indexes": [
+        111
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000052"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000053",
+      "local_cluster_id": "C019",
+      "event_title": "King Charles Christmas Speech",
+      "event_reason": "King Charles urges forgiveness as the royal family spends holidays apart.",
+      "article_indexes": [
+        112
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000053"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000054",
+      "local_cluster_id": "C020",
+      "event_title": "Holiday Sports Betting Promos",
+      "event_reason": "Multiple gambling platform promotions and bonus codes for holiday games.",
+      "article_indexes": [
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000054"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000055",
+      "local_cluster_id": "C021",
+      "event_title": "Nigeria Christmas Stampede",
+      "event_reason": "Stampede at a Christmas charity event in Nigeria kills at least 19.",
+      "article_indexes": [
+        119
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000055"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000056",
+      "local_cluster_id": "C022",
+      "event_title": "ABC Christmas Movie Recommendations",
+      "event_reason": "ABC News releases a list of recommended Christmas movies.",
+      "article_indexes": [
+        120
+      ],
+      "batch_identifier": 4,
+      "member_cluster_ids": [
+        "EVT-20261226-000056"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 4"
+    },
+    {
+      "cluster_id": "EVT-20261226-000057",
+      "local_cluster_id": "C001",
+      "event_title": "Holiday stories compilation",
+      "event_reason": "Single article about holiday stories",
+      "article_indexes": [
+        121
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000057"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000058",
+      "local_cluster_id": "C002",
+      "event_title": "Trump-McEntee Iran policy dispute",
+      "event_reason": "Specific political dispute between Trump and McEntee",
+      "article_indexes": [
+        122
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000058"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000059",
+      "local_cluster_id": "C003",
+      "event_title": "King's Christmas broadcast on technology",
+      "event_reason": "King's Christmas speech about humanity and technology",
+      "article_indexes": [
+        123
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000059"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000060",
+      "local_cluster_id": "C004",
+      "event_title": "Harry Potter TV show reviews",
+      "event_reason": "Fan and critic reactions to new Harry Potter show",
+      "article_indexes": [
+        124
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000060"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000061",
+      "local_cluster_id": "C005",
+      "event_title": "Bruce Willis wife dementia registry call",
+      "event_reason": "Emmily Willis campaign for US dementia registry",
+      "article_indexes": [
+        125
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000061"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000062",
+      "local_cluster_id": "C006",
+      "event_title": "Strictly Come Dancing Christmas finale",
+      "event_reason": "Christmas-themed Strictly Come Dancing episode results",
+      "article_indexes": [
+        126
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000062"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000063",
+      "local_cluster_id": "C007",
+      "event_title": "US Christmas Day storms",
+      "event_reason": "Storms disrupting travel and power on Christmas Day in US",
+      "article_indexes": [
+        127
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000063"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000064",
+      "local_cluster_id": "C008",
+      "event_title": "UK EuroMillions Christmas jackpot",
+      "event_reason": "UK player wins EuroMillions jackpot on Christmas Day",
+      "article_indexes": [
+        128
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000064"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000065",
+      "local_cluster_id": "C009",
+      "event_title": "2026 Quiz of the Year",
+      "event_reason": "Part 2 of the 2026 annual quiz",
+      "article_indexes": [
+        129
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000065"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000066",
+      "local_cluster_id": "C010",
+      "event_title": "Year of the squishy",
+      "event_reason": "Article about the trend of squishy toys in 2026",
+      "article_indexes": [
+        130
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000066"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000067",
+      "local_cluster_id": "C011",
+      "event_title": "Niagara Falls tourism development",
+      "event_reason": "Canada's effort to develop Niagara Falls tourism",
+      "article_indexes": [
+        131
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000067"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000068",
+      "local_cluster_id": "C012",
+      "event_title": "Alice Goodridge ice swimming",
+      "event_reason": "Ice swimmer's recovery story",
+      "article_indexes": [
+        132
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000068"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000069",
+      "local_cluster_id": "C013",
+      "event_title": "China warns on US chip law",
+      "event_reason": "China's economic warning regarding US chip legislation",
+      "article_indexes": [
+        133
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000069"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000070",
+      "local_cluster_id": "C014",
+      "event_title": "UK papers review",
+      "event_reason": "Summary of UK newspaper headlines",
+      "article_indexes": [
+        134
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000070"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000071",
+      "local_cluster_id": "C015",
+      "event_title": "German voice actors vs AI",
+      "event_reason": "German voice actors' concerns about AI dubbing",
+      "article_indexes": [
+        135
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000071"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000072",
+      "local_cluster_id": "C016",
+      "event_title": "Pygmy hippo birth in Virginia",
+      "event_reason": "Birth of a rare pygmy hippo at Virginia zoo",
+      "article_indexes": [
+        136
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000072"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000073",
+      "local_cluster_id": "C017",
+      "event_title": "UK mild Christmas Day weather",
+      "event_reason": "UK records one of its mildest Christmas Days",
+      "article_indexes": [
+        137
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000073"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000074",
+      "local_cluster_id": "C018",
+      "event_title": "Wham's Last Christmas number one",
+      "event_reason": "Wham's song becomes 75th Christmas number one",
+      "article_indexes": [
+        138
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000074"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000075",
+      "local_cluster_id": "C019",
+      "event_title": "Birmingham murder arrest",
+      "event_reason": "Man found stabbed in Birmingham, leading to arrest",
+      "article_indexes": [
+        139
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000075"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000076",
+      "local_cluster_id": "C020",
+      "event_title": "English football goals record",
+      "event_reason": "66 goals in 10 games in English football",
+      "article_indexes": [
+        140
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000076"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000077",
+      "local_cluster_id": "C021",
+      "event_title": "2026 best sports photos",
+      "event_reason": "Compilation of best sports photos of 2026",
+      "article_indexes": [
+        141
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000077"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000078",
+      "local_cluster_id": "C022",
+      "event_title": "Tribe tour cancellation",
+      "event_reason": "Band Tribe out of tour after eye surgery",
+      "article_indexes": [
+        142
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000078"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000079",
+      "local_cluster_id": "C023",
+      "event_title": "England players Christmas panto",
+      "event_reason": "England football team's Christmas panto",
+      "article_indexes": [
+        143
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000079"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000080",
+      "local_cluster_id": "C024",
+      "event_title": "White panda survival in China",
+      "event_reason": "Rare all-white panda survives into adulthood",
+      "article_indexes": [
+        144
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000080"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000081",
+      "local_cluster_id": "C025",
+      "event_title": "Iran designates Australian Navy terrorist",
+      "event_reason": "Iran's retaliatory designation of Australian Navy",
+      "article_indexes": [
+        145
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000081"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000082",
+      "local_cluster_id": "C026",
+      "event_title": "Australia 2027 tech turmoil",
+      "event_reason": "Australia's tech issues including teen social media ban",
+      "article_indexes": [
+        146
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000082"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000083",
+      "local_cluster_id": "C027",
+      "event_title": "Australia Christmas snow",
+      "event_reason": "Rare Christmas snow in mainland Australia",
+      "article_indexes": [
+        147
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000083"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000084",
+      "local_cluster_id": "C028",
+      "event_title": "NSW Christmas Day bail courts",
+      "event_reason": "NSW bail courts operating on Christmas Day",
+      "article_indexes": [
+        148
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000084"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000085",
+      "local_cluster_id": "C029",
+      "event_title": "SE Australia wet Christmas",
+      "event_reason": "Strong winds and high tides affecting SE Australia on Christmas",
+      "article_indexes": [
+        149
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000085"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000086",
+      "local_cluster_id": "C030",
+      "event_title": "Nato response to Russian missile",
+      "event_reason": "Nato bolstering defenses after Russian missile incident over Finland",
+      "article_indexes": [
+        150
+      ],
+      "batch_identifier": 5,
+      "member_cluster_ids": [
+        "EVT-20261226-000086"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 5"
+    },
+    {
+      "cluster_id": "EVT-20261226-000087",
+      "local_cluster_id": "C001",
+      "event_title": "俄乌停火期结束",
+      "event_reason": "俄乌停火协议结束及双方指责违约的报道",
+      "article_indexes": [
+        151
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000087"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000088",
+      "local_cluster_id": "C002",
+      "event_title": "教皇圣诞寄语",
+      "event_reason": "教皇在圣诞讯息中提及战争与AI风险",
+      "article_indexes": [
+        152
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000088"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000089",
+      "local_cluster_id": "C003",
+      "event_title": "意大利赋予蜜蜂权利",
+      "event_reason": "意大利小镇投票赋予蜜蜂感知生物权利",
+      "article_indexes": [
+        153
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000089"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000090",
+      "local_cluster_id": "C004",
+      "event_title": "意大利富人税收政策",
+      "event_reason": "讨论退出税对意大利富人避税天堂地位的影响",
+      "article_indexes": [
+        154
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000090"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000091",
+      "local_cluster_id": "C005",
+      "event_title": "美国驻耶路撒冷使馆",
+      "event_reason": "美国在巴勒斯坦土地上新建耶路撒冷使馆",
+      "article_indexes": [
+        155
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000091"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000092",
+      "local_cluster_id": "C006",
+      "event_title": "尼泊尔洪水灾后恢复",
+      "event_reason": "尼泊尔洪水幸存者抱怨恢复进程缓慢",
+      "article_indexes": [
+        156
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000092"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000093",
+      "local_cluster_id": "C007",
+      "event_title": "英国癌症诊疗延误",
+      "event_reason": "英格兰医院未能达成癌症诊疗关键目标",
+      "article_indexes": [
+        157
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000093"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000094",
+      "local_cluster_id": "C008",
+      "event_title": "父亲育儿假倡议",
+      "event_reason": "Neil Kinnock支持延长带薪育儿假",
+      "article_indexes": [
+        158
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000094"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000095",
+      "local_cluster_id": "C009",
+      "event_title": "卡米拉王后缺席圣诞礼拜",
+      "event_reason": "卡米拉王后因流感康复缺席桑德林厄姆圣诞礼拜",
+      "article_indexes": [
+        159
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000095"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000096",
+      "local_cluster_id": "C010",
+      "event_title": "纽约数据中心禁令延长",
+      "event_reason": "纽约州长延长数据中心暂停令至2027年底",
+      "article_indexes": [
+        160
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000096"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000097",
+      "local_cluster_id": "C011",
+      "event_title": "俄勒冈警方枪击案",
+      "event_reason": "俄勒冈州被枪杀女子家属要求警方提供答案",
+      "article_indexes": [
+        161
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000097"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000098",
+      "local_cluster_id": "C012",
+      "event_title": "赫格塞斯任命争议人物",
+      "event_reason": "赫格塞斯任命有仇恨言论记录者担任宗教事务职位",
+      "article_indexes": [
+        162
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000098"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000099",
+      "local_cluster_id": "C013",
+      "event_title": "美国圣诞风暴",
+      "event_reason": "强大圣诞风暴导致美国停电和旅行中断",
+      "article_indexes": [
+        163
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000099"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000100",
+      "local_cluster_id": "C014",
+      "event_title": "爱泼斯坦案法案通过",
+      "event_reason": "国会推翻特朗普否决，爱泼斯坦案调查继续",
+      "article_indexes": [
+        164
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000100"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000101",
+      "local_cluster_id": "C015",
+      "event_title": "全球股市年度回顾",
+      "event_reason": "回顾全球最热股票市场的剧烈波动年份",
+      "article_indexes": [
+        165
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000101"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000102",
+      "local_cluster_id": "C016",
+      "event_title": "博德图书馆数字化角色",
+      "event_reason": "牛津博德图书馆在数字时代的作用",
+      "article_indexes": [
+        166
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000102"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000103",
+      "local_cluster_id": "C017",
+      "event_title": "海湾冲突影响航空业",
+      "event_reason": "海湾冲突重塑全球航空地图",
+      "article_indexes": [
+        167
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000103"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000104",
+      "local_cluster_id": "C018",
+      "event_title": "金价预测",
+      "event_reason": "华尔街银行预测金价在年末抛售后2027年回升",
+      "article_indexes": [
+        168
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000104"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000105",
+      "local_cluster_id": "C019",
+      "event_title": "葡萄酒投资回报",
+      "event_reason": "葡萄酒投资者在三年亏损后庆祝收益",
+      "article_indexes": [
+        169
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000105"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000106",
+      "local_cluster_id": "C020",
+      "event_title": "亚马逊AI购物助手",
+      "event_reason": "亚马逊开放AI购物助手功能尽管存在广告收入威胁",
+      "article_indexes": [
+        170
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000106"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000107",
+      "local_cluster_id": "C021",
+      "event_title": "五星级酒店逆势增长",
+      "event_reason": "五星级酒店在奢侈品低迷中表现良好",
+      "article_indexes": [
+        171
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000107"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000108",
+      "local_cluster_id": "C022",
+      "event_title": "英国节日游泳取消",
+      "event_reason": "因新水安指南英国多地节日游泳取消",
+      "article_indexes": [
+        172
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000108"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000109",
+      "local_cluster_id": "C023",
+      "event_title": "英国税务欠款",
+      "event_reason": "秋季HMRC被拖欠270亿英镑逾期税款",
+      "article_indexes": [
+        173
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000109"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000110",
+      "local_cluster_id": "C024",
+      "event_title": "智能眼镜隐私调查",
+      "event_reason": "调查显示大多数英国人对使用智能眼镜感到不适",
+      "article_indexes": [
+        174
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000110"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000111",
+      "local_cluster_id": "C025",
+      "event_title": "公务员谈AI变革",
+      "event_reason": "前民事服务主管谈论AI改造国家的力量",
+      "article_indexes": [
+        175
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000111"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000112",
+      "local_cluster_id": "C026",
+      "event_title": "英国房地产市场展望",
+      "event_reason": "英国房地产市场'两个半身'现象预计持续至2027年",
+      "article_indexes": [
+        176
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000112"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000113",
+      "local_cluster_id": "C027",
+      "event_title": "住房可负担性挑战",
+      "event_reason": "在冲击时代实现住房可负担性的艰难探索",
+      "article_indexes": [
+        177
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000113"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000114",
+      "local_cluster_id": "C028",
+      "event_title": "非洲崛起叙事批评",
+      "event_reason": "批评'非洲崛起'的盲目乐观叙事具有危险性",
+      "article_indexes": [
+        178
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000114"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000115",
+      "local_cluster_id": "C029",
+      "event_title": "保护ICC免受制裁",
+      "event_reason": "ICC高级官员呼吁各国立即行动保护ICC免受美国制裁",
+      "article_indexes": [
+        179
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000115"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000116",
+      "local_cluster_id": "C030",
+      "event_title": "俄罗斯飞机侵犯芬兰领空",
+      "event_reason": "芬兰报告俄罗斯飞机新入侵事件后发生抗议",
+      "article_indexes": [
+        180
+      ],
+      "batch_identifier": 6,
+      "member_cluster_ids": [
+        "EVT-20261226-000116"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 6"
+    },
+    {
+      "cluster_id": "EVT-20261226-000117",
+      "local_cluster_id": "C001",
+      "event_title": "日本网络安全与后量子密码学政策及数据泄露事件",
+      "event_reason": "两者均涉及日本国内网络安全动态，Takaichi推动后量子密码学与大规模个人身份号码（My Number）数据泄露事件共同构成当日日本网络安全领域的重大事态。",
+      "article_indexes": [
+        181,
+        189
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000117"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000118",
+      "local_cluster_id": "C002",
+      "event_title": "日本政府调整对美驻军预算与国家安全战略经济韧性",
+      "event_reason": "两者均反映日本当前国家安全战略转向，包括大幅提高驻军费用以强化同盟关系以及新安全战略中优先经济韧性，属于日本外交与安保政策调整的同一事件背景。",
+      "article_indexes": [
+        182,
+        197
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000118"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000119",
+      "local_cluster_id": "C003",
+      "event_title": "日本政坛动荡：教育相去职暗示与反对党进一步分裂",
+      "event_reason": "两者均描述日本国内政治不稳定，包括Takaichi暗示替换深陷困境的教育大臣以及反对党阵营进一步分裂，属于日本内阁与议会政治动态。",
+      "article_indexes": [
+        183,
+        190
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000119"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000120",
+      "local_cluster_id": "C004",
+      "event_title": "日本政府讨论外国居民管理相关政策",
+      "event_reason": "两者均涉及日本针对外国居民的管理与政策讨论，包括专家对控制外国居民人数的意见分歧以及政府小组考虑为移居者提供数百小时教育。",
+      "article_indexes": [
+        184,
+        194
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000120"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000121",
+      "local_cluster_id": "C005",
+      "event_title": "厚生劳动省下令更新Mounjaro药品说明书",
+      "event_reason": "日本厚生劳动省针对减肥/糖尿病药物Mounjaro的监管动作。",
+      "article_indexes": [
+        185
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000121"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000122",
+      "local_cluster_id": "C006",
+      "event_title": "茨城县新“长途步道”助力乡村复兴",
+      "event_reason": "茨城县通过建设新的长途步道促进乡村经济发展的报道。",
+      "article_indexes": [
+        186
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000122"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000123",
+      "local_cluster_id": "C007",
+      "event_title": "自卫队官员死亡后报告问题调查",
+      "event_reason": "关于日本自卫队一名官员死亡后发生的报告程序违规问题的调查结果。",
+      "article_indexes": [
+        187
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000123"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000124",
+      "local_cluster_id": "C008",
+      "event_title": "Go Oiwa准备接管 ascendant Japan 领导权",
+      "event_reason": "关于Go Oiwa即将在ascendant Japan（可能为公司或组织）接任领导职务的报道。",
+      "article_indexes": [
+        188
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000124"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000125",
+      "local_cluster_id": "C009",
+      "event_title": "2026年日本文学市场经典作品复兴",
+      "event_reason": "在文学热潮背景下，2026年日本书籍市场中经典作品重新受欢迎的现象。",
+      "article_indexes": [
+        191
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000125"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000126",
+      "local_cluster_id": "C010",
+      "event_title": "GMO放弃被黑客攻击的Onamae.com桌面云桌面服务",
+      "event_reason": "日本IT公司GMO因安全漏洞（被黑客攻击）而终止Onamae.com桌面云桌面服务的报道。",
+      "article_indexes": [
+        192
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000126"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000127",
+      "local_cluster_id": "C011",
+      "event_title": "特朗普签署限制中国获取AI芯片法案及美中关系",
+      "event_reason": "特朗普签署限制中国获取AI芯片的法案，北京威胁报复，以及关于美中共同存在的评论文章，均属于美中科技脱钩与地缘政治紧张事件。",
+      "article_indexes": [
+        193,
+        198
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000127"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000128",
+      "local_cluster_id": "C012",
+      "event_title": "C.J. Stroud最后一刻达阵助德州人击败老鹰",
+      "event_reason": "NFL比赛中C.J. Stroud为德州人队投出关键达阵传球帮助球队获胜的报道。",
+      "article_indexes": [
+        195
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000128"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000129",
+      "local_cluster_id": "C013",
+      "event_title": "日本儿童癌症家庭支持缺口调查",
+      "event_reason": "调查显示日本患癌儿童家庭面临支持体系缺口的问题。",
+      "article_indexes": [
+        196
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000129"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000130",
+      "local_cluster_id": "C014",
+      "event_title": "俄罗斯警方警告“秘密圣诞老人”诈骗活动",
+      "event_reason": "俄罗斯警方针对节日期间“秘密圣诞老人”活动中的个人信息和财务数据诈骗进行警告。",
+      "article_indexes": [
+        199
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000130"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000131",
+      "local_cluster_id": "C015",
+      "event_title": "俄罗斯多地公寓供暖恢复工作",
+      "event_reason": "报道俄罗斯所有公寓楼中供暖系统恢复工作的进展。",
+      "article_indexes": [
+        200
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000131"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000132",
+      "local_cluster_id": "C016",
+      "event_title": "激光系统反无人机高效能",
+      "event_reason": "关于激光武器系统在对抗无人机方面的高效能及成本效益的报道。",
+      "article_indexes": [
+        201
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000132"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000133",
+      "local_cluster_id": "C017",
+      "event_title": "俄罗斯国防部额外物质激励制度生效",
+      "event_reason": "报道俄罗斯国防部实施的额外物质激励制度正式生效。",
+      "article_indexes": [
+        202
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000133"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000134",
+      "local_cluster_id": "C018",
+      "event_title": "加里宁格勒居民区分挑衅与实际威胁",
+      "event_reason": "报道加里宁格勒地区居民能够区分挑衅行为与实际安全威胁，局势稳定。",
+      "article_indexes": [
+        203
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000134"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000135",
+      "local_cluster_id": "C019",
+      "event_title": "FSB说明如何安全离开招募者控制",
+      "event_reason": "俄罗斯FSB发布指南，说明如何无后果地脱离恐怖组织招募者的控制。",
+      "article_indexes": [
+        204
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000135"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000136",
+      "local_cluster_id": "C020",
+      "event_title": "东南亚小鼠鹿（Pucian）",
+      "event_reason": "关于东南亚一种名为小鼠鹿（Pucian/Mouse deer）的动物介绍。",
+      "article_indexes": [
+        205
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000136"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000137",
+      "local_cluster_id": "C021",
+      "event_title": "甲米赖岛半岛Pra Nang海滩",
+      "event_reason": "介绍泰国甲米省赖岛半岛上的Pra Nang海滩的旅游信息。",
+      "article_indexes": [
+        206
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000137"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000138",
+      "local_cluster_id": "C022",
+      "event_title": "石榴清洗方法",
+      "event_reason": "分享一种清洗石榴的生活技巧。",
+      "article_indexes": [
+        207
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000138"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000139",
+      "local_cluster_id": "C023",
+      "event_title": "小猪-穿山甲",
+      "event_reason": "关于“Piglet-pangolin”（可能为杂交或误称动物）的简短记录。",
+      "article_indexes": [
+        208
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000139"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000140",
+      "local_cluster_id": "C024",
+      "event_title": "大象喜欢游泳",
+      "event_reason": "记录大象喜爱游泳的行为。",
+      "article_indexes": [
+        209
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000140"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000141",
+      "local_cluster_id": "C025",
+      "event_title": "保险",
+      "event_reason": "标题仅为“Insurance”，无具体事件信息，作为独立条目。",
+      "article_indexes": [
+        210
+      ],
+      "batch_identifier": 7,
+      "member_cluster_ids": [
+        "EVT-20261226-000141"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 7"
+    },
+    {
+      "cluster_id": "EVT-20261226-000142",
+      "local_cluster_id": "C001",
+      "event_title": "Bromo火山信息",
+      "event_reason": "关于印尼Bromo火山的一般性信息介绍",
+      "article_indexes": [
+        211
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000142"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000143",
+      "local_cluster_id": "C002",
+      "event_title": "土耳其Faralya海边夜景",
+      "event_reason": "关于土耳其Faralya海边夜景的描述",
+      "article_indexes": [
+        212
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000143"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000144",
+      "local_cluster_id": "C003",
+      "event_title": "狒狒学习研究",
+      "event_reason": "关于狒狒为了刺激而学习的科学发现",
+      "article_indexes": [
+        213
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000144"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000145",
+      "local_cluster_id": "C004",
+      "event_title": "推动经济向新向优发展",
+      "event_reason": "关于2027年中国经济工作方向的政策解读",
+      "article_indexes": [
+        214
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000145"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000146",
+      "local_cluster_id": "C005",
+      "event_title": "韩美外交电话",
+      "event_reason": "韩国和高级外交官通过电话重申同盟关系",
+      "article_indexes": [
+        215
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000146"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000147",
+      "local_cluster_id": "C006",
+      "event_title": "AI阅读激励元帖子",
+      "event_reason": "关于AI阅读激励的元帖子",
+      "article_indexes": [
+        216
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000147"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000148",
+      "local_cluster_id": "C007",
+      "event_title": "心学与党性讨论",
+      "event_reason": "关于修好心学加强党性的讨论",
+      "article_indexes": [
+        217
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000148"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000149",
+      "local_cluster_id": "C008",
+      "event_title": "LessWrong上关于Bostrom的讨论",
+      "event_reason": "LessWrong社区上关于Bostrom‘Lazy Adam’悖论的讨论",
+      "article_indexes": [
+        218
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000149"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000150",
+      "local_cluster_id": "C009",
+      "event_title": "中国节水产业产值超8600亿",
+      "event_reason": "中国节水产业产值规模超过8600亿元",
+      "article_indexes": [
+        219
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000150"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000151",
+      "local_cluster_id": "C010",
+      "event_title": "中国央企资产超10万亿",
+      "event_reason": "中国中央企业资产总额首次超过10万亿元",
+      "article_indexes": [
+        220
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000151"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000152",
+      "local_cluster_id": "C011",
+      "event_title": "人民日报图片报道",
+      "event_reason": "人民日报的图片报道",
+      "article_indexes": [
+        221
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000152"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000153",
+      "local_cluster_id": "C012",
+      "event_title": "玛雅铁路贯通",
+      "event_reason": "现代化铁路贯通玛雅文明腹地",
+      "article_indexes": [
+        222
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000153"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000154",
+      "local_cluster_id": "C013",
+      "event_title": "玛雅铁路贯通",
+      "event_reason": "现代化铁路贯通玛雅文明腹地",
+      "article_indexes": [
+        223
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000154"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000155",
+      "local_cluster_id": "C014",
+      "event_title": "动荡世界中的稳定力量",
+      "event_reason": "关于中国在动荡世界中作为稳定力量的讨论",
+      "article_indexes": [
+        224
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000155"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000156",
+      "local_cluster_id": "C015",
+      "event_title": "AI向善发展",
+      "event_reason": "关于促进人工智能向上向善发展的报道",
+      "article_indexes": [
+        225
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000156"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000157",
+      "local_cluster_id": "C016",
+      "event_title": "冰雪消费活力",
+      "event_reason": "关于以冰雪为媒展现中国消费新活力的报道",
+      "article_indexes": [
+        226
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000157"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000158",
+      "local_cluster_id": "C017",
+      "event_title": "中国制造业供给充裕",
+      "event_reason": "关于从充裕供给角度理解中国制造业发展的讨论",
+      "article_indexes": [
+        227
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000158"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000159",
+      "local_cluster_id": "C018",
+      "event_title": "人民日报编辑信息",
+      "event_reason": "人民日报某版的编辑信息",
+      "article_indexes": [
+        228
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000159"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000160",
+      "local_cluster_id": "C019",
+      "event_title": "AI对数学家影响",
+      "event_reason": "关于AI对数学家影响和AIGC指南更新的讨论",
+      "article_indexes": [
+        229
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000160"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000161",
+      "local_cluster_id": "C020",
+      "event_title": "蜜蜂成为‘王’的秘密",
+      "event_reason": "关于蜜蜂成为‘王’的秘密的科学解释",
+      "article_indexes": [
+        230
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000161"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000162",
+      "local_cluster_id": "C021",
+      "event_title": "大脑知识地图绘制",
+      "event_reason": "关于高效绘制大脑知识地图的科学解释",
+      "article_indexes": [
+        231
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000162"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000163",
+      "local_cluster_id": "C022",
+      "event_title": "贵州西部生态演化史",
+      "event_reason": "关于中国科学家重建贵州西部3400年生态演化史的报道",
+      "article_indexes": [
+        232
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000163"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000164",
+      "local_cluster_id": "C023",
+      "event_title": "杭州临平AI+发展",
+      "event_reason": "关于杭州临平区推进AI+激活新质生产力的报道",
+      "article_indexes": [
+        233
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000164"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000165",
+      "local_cluster_id": "C024",
+      "event_title": "策展促进文化交流",
+      "event_reason": "关于以策展促进本土与世界对话的报道",
+      "article_indexes": [
+        234
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000165"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000166",
+      "local_cluster_id": "C025",
+      "event_title": "出行路上邂逅美",
+      "event_reason": "关于出行空间艺术一体化设计的讨论",
+      "article_indexes": [
+        235
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000166"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000167",
+      "local_cluster_id": "C026",
+      "event_title": "画中感受九阳消寒",
+      "event_reason": "关于在画中感受‘九阳消寒’的讨论",
+      "article_indexes": [
+        236
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000167"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000168",
+      "local_cluster_id": "C027",
+      "event_title": "百工造物到数字创生",
+      "event_reason": "关于从百工造物到数字创生的讨论",
+      "article_indexes": [
+        237
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000168"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000169",
+      "local_cluster_id": "C028",
+      "event_title": "油画《赐璧溪水》",
+      "event_reason": "关于油画《赐璧溪水》的图片报道",
+      "article_indexes": [
+        238
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000169"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    },
+    {
+      "cluster_id": "EVT-20261226-000170",
+      "local_cluster_id": "C029",
+      "event_title": "科技高管审美选择",
+      "event_reason": "关于科技高管审美选择的社会背景与争议",
+      "article_indexes": [
+        239
+      ],
+      "batch_identifier": 8,
+      "member_cluster_ids": [
+        "EVT-20261226-000170"
+      ],
+      "global_id_source": "python_global_registry",
+      "global_registry_source": "Batch 8"
+    }
+  ],
+  "saved_at": "2026-12-26T12:50:27.431371+08:00"
+}
