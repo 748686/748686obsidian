@@ -1,0 +1,2332 @@
+{
+  "version": "6.5.3",
+  "date": "2026-12-31",
+  "language": "en",
+  "clusters": [
+    {
+      "event_id": "EVT-20261231-000001",
+      "event_title": "LessWrong发布关于非命令式上下文减少LLM奖励黑客攻击的研究",
+      "event_reason": "Cluster 1和Cluster 24指向同一篇LessWrong博客文章及同一项具体研究。Cluster 1明确说明Article 1是Article 24中包含的同一篇LessWrong博客文章的标题引用，二者描述的是同一个具体研究事件的发布。",
+      "article_indexes": [
+        1,
+        24,
+        25
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000002",
+      "event_title": "韩国FTC阻止Naver收购加密货币交易所",
+      "event_reason": "单一新闻事件，无其他相关文章。",
+      "article_indexes": [
+        2
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000003",
+      "event_title": "软件EQ修复曼陀林阻抗失配",
+      "event_reason": "单一技术博客主题，无其他相关事件文章。",
+      "article_indexes": [
+        3
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000004",
+      "event_title": "中国2026年贸易和FDI数据支持高水平开放目标",
+      "event_reason": "单一财经新闻，无其他相关事件文章。",
+      "article_indexes": [
+        4
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000005",
+      "event_title": "中国立法机关审查医疗、旅游和财政政策进展",
+      "event_reason": "单一国内政策新闻，无其他相关事件文章。",
+      "article_indexes": [
+        5
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000006",
+      "event_title": "美国斡旋囚犯交换：特朗普对俄乌和平表示乐观",
+      "event_reason": "单一外交事件，无其他相关事件文章。",
+      "article_indexes": [
+        6
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000007",
+      "event_title": "AI黑客攻击马里兰和堪萨斯州政府",
+      "event_reason": "单一网络安全事件，无其他相关事件文章。",
+      "article_indexes": [
+        7
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000008",
+      "event_title": "社区规范、警察、领导力和虐待报告",
+      "event_reason": "单一社会学/社区治理话题，无其他相关事件文章。",
+      "article_indexes": [
+        8
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000009",
+      "event_title": "南亚裔人士首次在美国部分州当选公职",
+      "event_reason": "单一美国政治/移民新闻，无其他相关事件文章。",
+      "article_indexes": [
+        9
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000010",
+      "event_title": "并非所有排毒都是垃圾",
+      "event_reason": "单一健康/生活方式博客主题，无其他相关事件文章。",
+      "article_indexes": [
+        10
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000011",
+      "event_title": "特朗普对古巴的打击威胁及美国军事影响",
+      "event_reason": "Cluster 11和Cluster 12均围绕特朗普对古巴的打击/行动及其引发的美国军事紧张状态。虽然来源角度略有不同（观点vs新闻），但指向同一具体地缘政治事态的发展，符合‘同一正在持续发展的单一现实事件’合并标准。",
+      "article_indexes": [
+        11,
+        12
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000013",
+      "event_title": "本周世界",
+      "event_reason": "泛指的新闻综述，无法与特定单一事件绑定，单独成簇。",
+      "article_indexes": [
+        13
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000014",
+      "event_title": "用Scott Alexander对《白鲸》的解读解决对齐问题",
+      "event_reason": "单一AI对齐/哲学评论文章，无其他相关事件文章。",
+      "article_indexes": [
+        14
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000015",
+      "event_title": "HPMOR插图有声书",
+      "event_reason": "单一创意作品更新，无其他相关事件文章。",
+      "article_indexes": [
+        15
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000016",
+      "event_title": "英国人爱花吗？",
+      "event_reason": "单一文化/生活方式话题，无其他相关事件文章。",
+      "article_indexes": [
+        16
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000017",
+      "event_title": "冰岛总理弗罗斯塔多蒂尔将访华",
+      "event_reason": "单一外交访问新闻，无其他相关事件文章。",
+      "article_indexes": [
+        17
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000018",
+      "event_title": "学习贯彻党的二十届五中全会精神",
+      "event_reason": "单一国内政治学习/报道主题，无其他相关事件文章。",
+      "article_indexes": [
+        18
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000019",
+      "event_title": "五角大楼称中国军事能力提升引发台湾担忧",
+      "event_reason": "单一军事/地缘政治新闻，无其他相关事件文章。",
+      "article_indexes": [
+        19
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000020",
+      "event_title": "英国新年荣誉名单公布",
+      "event_reason": "单一英国社会新闻，无其他相关事件文章。",
+      "article_indexes": [
+        20
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000021",
+      "event_title": "准备好迎接警告射击",
+      "event_reason": "标题模糊，无具体事件背景，单独成簇。",
+      "article_indexes": [
+        21
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000022",
+      "event_title": "把工厂建在离机遇最近的地方",
+      "event_reason": "单一中国机遇/制造业主题报道，无其他相关事件文章。",
+      "article_indexes": [
+        22
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000023",
+      "event_title": "LessOnline 2026复活",
+      "event_reason": "单一网站/项目更新，无其他相关事件文章。",
+      "article_indexes": [
+        23
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000025",
+      "event_title": "俄罗斯延长特别行动人员信贷假期",
+      "event_reason": "单一俄罗斯国内政策新闻，无其他相关事件文章。",
+      "article_indexes": [
+        26
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000026",
+      "event_title": "俄罗斯在克里米亚海事仲裁案中胜诉乌克兰",
+      "event_reason": "单一国际法律/外交事件，无其他相关事件文章。",
+      "article_indexes": [
+        27
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000027",
+      "event_title": "国家主席习近平将发表二〇二七年新年贺词",
+      "event_reason": "单一国内官方活动预告，无其他相关事件文章。",
+      "article_indexes": [
+        28
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000028",
+      "event_title": "中国颁布反间谍法实施条例",
+      "event_reason": "单一中国立法新闻，无其他相关事件文章。",
+      "article_indexes": [
+        29
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000029",
+      "event_title": "原安徽省委副书记鲁荣荆逝世",
+      "event_reason": "单一人物逝世新闻，无其他相关事件文章。",
+      "article_indexes": [
+        30
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000030",
+      "event_title": "美国禁止中国产汽车",
+      "event_reason": "涉及美国政策，无其他关联文章",
+      "article_indexes": [
+        31
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000031",
+      "event_title": "英国能源安全与成本担忧",
+      "event_reason": "涉及英国能源议题，无其他关联文章",
+      "article_indexes": [
+        32
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000032",
+      "event_title": "中国国务院2026年12月人事变动",
+      "event_reason": "中国政府人事调整，无其他关联文章",
+      "article_indexes": [
+        33
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000033",
+      "event_title": "人民日报2026年12月31日期刊版面报道（头版与二版）",
+      "event_reason": "Cluster 1 ('锚定目标阔步前行' 02版) 与 Cluster 17 (同名 01版) 属于同一份特定日期报纸的连续版面报道，构成同一出版物事件。",
+      "article_indexes": [
+        34,
+        53
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000034",
+      "event_title": "美国对古巴军事打击",
+      "event_reason": "涉及同一事件的报道、外交反应及程序性通知",
+      "article_indexes": [
+        35,
+        40,
+        46
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000035",
+      "event_title": "封面故事年度回顾通讯",
+      "event_reason": "媒体回顾性内容，无其他关联文章",
+      "article_indexes": [
+        36
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000036",
+      "event_title": "朴槿惠弹劾相关政治争议",
+      "event_reason": "涉及特定政治人物弹劾程序及各方回应",
+      "article_indexes": [
+        37,
+        38
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000037",
+      "event_title": "韩国推动美朝对话",
+      "event_reason": "涉及韩国外交政策，无其他关联文章",
+      "article_indexes": [
+        39
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000038",
+      "event_title": "俄罗斯上调最低养老金与工资标准",
+      "event_reason": "俄罗斯社保政策，无其他关联文章",
+      "article_indexes": [
+        41
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000039",
+      "event_title": "贝尔格莱德军工厂爆炸致21死",
+      "event_reason": "塞尔维亚工业事故，无其他关联文章",
+      "article_indexes": [
+        42
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000040",
+      "event_title": "俄罗斯地区养老金水平调查",
+      "event_reason": "俄罗斯社会统计数据，无其他关联文章",
+      "article_indexes": [
+        43
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000041",
+      "event_title": "爱沙尼亚总统否认北约进攻计划",
+      "event_reason": "北约与俄罗斯地缘政治争议，无其他关联文章",
+      "article_indexes": [
+        44
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000042",
+      "event_title": "烟花爆竹安全提示",
+      "event_reason": "节日安全常识，无其他关联文章",
+      "article_indexes": [
+        45
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000043",
+      "event_title": "金正恩向普京致新年祝贺",
+      "event_reason": "朝俄外交互动，无其他关联文章",
+      "article_indexes": [
+        47
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000044",
+      "event_title": "俄罗斯道德文化教材入校",
+      "event_reason": "俄罗斯教育改革，无其他关联文章",
+      "article_indexes": [
+        48
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000045",
+      "event_title": "中俄2026年合作成果",
+      "event_reason": "中俄双边关系，无其他关联文章",
+      "article_indexes": [
+        49
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000046",
+      "event_title": "立陶宛边境口岸危机",
+      "event_reason": "波罗的海地区边境问题，无其他关联文章",
+      "article_indexes": [
+        50
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000047",
+      "event_title": "杜金卡市政抢修恢复排水",
+      "event_reason": "俄罗斯地方市政事务，无其他关联文章",
+      "article_indexes": [
+        51
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000048",
+      "event_title": "国家大剧院新年歌剧汇演",
+      "event_reason": "文化活动，无其他关联文章",
+      "article_indexes": [
+        52
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000050",
+      "event_title": "全国人大常委会委员长会议",
+      "event_reason": "中国立法机构会议，无其他关联文章",
+      "article_indexes": [
+        54
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000051",
+      "event_title": "中国对外开放新格局",
+      "event_reason": "中国经济政策评论，无其他关联文章",
+      "article_indexes": [
+        55
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000052",
+      "event_title": "快递队探访独居老人",
+      "event_reason": "社会公益报道，无其他关联文章",
+      "article_indexes": [
+        56
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000053",
+      "event_title": "雄安城市文化广场开馆",
+      "event_reason": "城市规划项目，无其他关联文章",
+      "article_indexes": [
+        57
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000054",
+      "event_title": "01版导读",
+      "event_reason": "报纸导航内容，无其他关联文章",
+      "article_indexes": [
+        58
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000055",
+      "event_title": "中国推进信访工作法治化",
+      "event_reason": "中国法治建设报道，无其他关联文章",
+      "article_indexes": [
+        59
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000056",
+      "event_title": "中国空调助力埃及工业",
+      "event_reason": "中埃经贸合作，无其他关联文章",
+      "article_indexes": [
+        60
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000057",
+      "event_title": "2026-12-31人民日报多版面无正文内容索引",
+      "event_reason": "所有文章均为同份报纸中未获取正文的目录或元数据项，无具体新闻事件可聚类。",
+      "article_indexes": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000058",
+      "event_title": "10版作者感言",
+      "event_reason": "特定版面编辑感言",
+      "article_indexes": [
+        91
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000059",
+      "event_title": "10版责编信息",
+      "event_reason": "版面编辑人员名单",
+      "article_indexes": [
+        92
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000060",
+      "event_title": "11版经济评论",
+      "event_reason": "关于经济势能的评论文章",
+      "article_indexes": [
+        93
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000061",
+      "event_title": "“一赞一分”考核质疑",
+      "event_reason": "关于民生考核机制的讨论",
+      "article_indexes": [
+        94
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000062",
+      "event_title": "平遥牛肉非遗产业化",
+      "event_reason": "非遗技艺与现代产业结合案例",
+      "article_indexes": [
+        95
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000063",
+      "event_title": "中国人寿2026增长报告",
+      "event_reason": "保险公司年度业绩发布",
+      "article_indexes": [
+        96
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000064",
+      "event_title": "反间谍法实施条例发布",
+      "event_reason": "法律法规具体条文发布",
+      "article_indexes": [
+        97
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000065",
+      "event_title": "新闻伦理委员会13周年",
+      "event_reason": "媒体责任报告里程碑纪念",
+      "article_indexes": [
+        98
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000066",
+      "event_title": "2026劳动法监督案例",
+      "event_reason": "劳动法律法规执行案例发布",
+      "article_indexes": [
+        99
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000067",
+      "event_title": "无内容提取",
+      "event_reason": "原文无法提取有效新闻",
+      "article_indexes": [
+        100
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000068",
+      "event_title": "澜湄区域环境与水资源合作深化",
+      "event_reason": "Cluster 7（环境合作）与 Cluster 9（水资源合作）均指向澜湄流域同一年度/同一框架下的区域治理合作行动。水资源管理是环境合作的核心组成部分，二者在时间（2026-12-31窗口）、主体（澜湄合作机制）、地缘范围高度一致，通常作为同一综合区域合作进程的不同侧面或同一会议/协议的多角度报道，属于同一具体现实事件的组成部分。",
+      "article_indexes": [
+        101,
+        103
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000069",
+      "event_title": "欧洲经济新动能展望",
+      "event_reason": "欧洲经济复苏分析",
+      "article_indexes": [
+        102
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000071",
+      "event_title": "莱索托启动人民币跨境支付",
+      "event_reason": "人民币支付系统在非洲落地",
+      "article_indexes": [
+        104
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000072",
+      "event_title": "隰县玉露香梨产业",
+      "event_reason": "地方特色农产品推广",
+      "article_indexes": [
+        105
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000073",
+      "event_title": "人民日报2026年12月31日版面责编信息汇编",
+      "event_reason": "Cluster 12（14版）、Cluster 16（17版）、Cluster 20（18版）均为同一份报纸（人民日报）同一日期（2026-12-31）不同版面的责任编辑人员名单。这是报纸出版流程中的标准元数据集合，属于同一“报纸出版”具体事件的组成部分，通常归并为该期报纸的编辑信息汇总。",
+      "article_indexes": [
+        106,
+        110,
+        114
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000074",
+      "event_title": "伊利品牌活动",
+      "event_reason": "乳制品企业品牌形象宣传",
+      "article_indexes": [
+        107
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000075",
+      "event_title": "湖南文旅融合发展",
+      "event_reason": "湖南省文化旅游产业成果",
+      "article_indexes": [
+        108
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000076",
+      "event_title": "年终法治平安报告",
+      "event_reason": "法治领域年终特别报道",
+      "article_indexes": [
+        109
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000078",
+      "event_title": "五四宪法起草地感悟",
+      "event_reason": "人民代表大会制度宣传",
+      "article_indexes": [
+        111
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000079",
+      "event_title": "代表之声栏目",
+      "event_reason": "人大代表言论汇编",
+      "article_indexes": [
+        112
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000080",
+      "event_title": "城市奔跑者权益保护",
+      "event_reason": "城市劳动者权益支持",
+      "article_indexes": [
+        113
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000082",
+      "event_title": "光大银行金融大文章",
+      "event_reason": "银行服务国家重大战略",
+      "article_indexes": [
+        115
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000083",
+      "event_title": "文艺精耕与代际传承艺术专题报道",
+      "event_reason": "Cluster 22（文艺精耕专题）、23（代际传承艺术）、24（舞台艺术十年磨）、25（艺术内外超越）、26（艺术对话）均围绕“文艺创作、传承、打磨及艺术家成长”这一特定媒体专题板块。从事件名称和内容判断看，它们属于同一媒体在特定日期推出的“文艺/艺术”系列深度报道合集，是同一编辑部策划的专题事件的不同篇章。",
+      "article_indexes": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000089",
+      "event_title": "人民日报报道玛姐民歌节700年历史",
+      "event_reason": "单独事件，关于民歌节的历史报道。",
+      "article_indexes": [
+        121
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000090",
+      "event_title": "人民日报2026年12月31日第20版",
+      "event_reason": "单独事件，报纸版面信息。",
+      "article_indexes": [
+        122
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000091",
+      "event_title": "特朗普考虑对伊朗发动新一轮重大打击",
+      "event_reason": "单独事件，关于美伊军事冲突的新闻。",
+      "article_indexes": [
+        123
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000092",
+      "event_title": "中国情报机构利用律师针对美国外交官",
+      "event_reason": "单独事件，关于情报间谍活动的新闻。",
+      "article_indexes": [
+        124
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000088",
+      "event_title": "加州风暴引发洪水与雪崩威胁",
+      "event_reason": "三篇文章均报道了同一场加州风暴系统导致的暴雨、洪水及太浩湖地区的极端雪崩威胁。",
+      "article_indexes": [
+        125,
+        126,
+        127
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000093",
+      "event_title": "D.S.A.赞扬古巴政府引起民主党内部争议",
+      "event_reason": "单独事件，关于政党内部立场的政治新闻。",
+      "article_indexes": [
+        128
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000094",
+      "event_title": "2027年生活趋势预测",
+      "event_reason": "单独事件，关于未来趋势的分析文章。",
+      "article_indexes": [
+        129
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000095",
+      "event_title": "最高法院大法官日益脱离怀疑论公众",
+      "event_reason": "单独事件，关于司法体系与公众关系的评论。",
+      "article_indexes": [
+        130
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000096",
+      "event_title": "NSA警告AI对加密技术构成威胁",
+      "event_reason": "单独事件，关于网络安全与AI技术的新警告。",
+      "article_indexes": [
+        131
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000097",
+      "event_title": "俄勒冈小镇在警察枪击事件后备受瞩目",
+      "event_reason": "单独事件，关于地方犯罪案件的新闻报道。",
+      "article_indexes": [
+        132
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000098",
+      "event_title": "Bryan Kohberger家人在逮捕前讨论爱达荷凶案",
+      "event_reason": "单独事件，关于爱达荷凶案嫌疑人的家庭背景新闻。",
+      "article_indexes": [
+        133
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000099",
+      "event_title": "马斯克被曝抄袭Anthropic AI技术",
+      "event_reason": "单独事件，关于科技公司知识产权纠纷的新闻。",
+      "article_indexes": [
+        134
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000100",
+      "event_title": "探寻‘生物年龄测试’的意义",
+      "event_reason": "单独事件，关于健康科技与生物标记物的探索。",
+      "article_indexes": [
+        135
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000101",
+      "event_title": "AI危险性在2027年不容忽视",
+      "event_reason": "单独事件，关于AI风险管理的观点文章。",
+      "article_indexes": [
+        136
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000102",
+      "event_title": "谈判代表解释特朗普破坏协议的原因",
+      "event_reason": "单独事件，关于特定外交或贸易协议破裂的政治分析。",
+      "article_indexes": [
+        137
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000103",
+      "event_title": "《火线》演员重聚引发社交媒体风暴",
+      "event_reason": "单独事件，关于流行文化事件的网络反应。",
+      "article_indexes": [
+        138
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000104",
+      "event_title": "佐治亚州首个国家公园Ocmulgee Mounds历史",
+      "event_reason": "单独事件，关于历史文化遗址的介绍。",
+      "article_indexes": [
+        139
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000105",
+      "event_title": "华盛顿最高法院维持跨性别体育禁令暂停",
+      "event_reason": "单独事件，关于司法判决的法律新闻。",
+      "article_indexes": [
+        140
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000106",
+      "event_title": "诺斯得风暴中无人居住船屋漂移至波士顿洛根机场附近",
+      "event_reason": "单独事件，特定风暴带来的具体安全事件。",
+      "article_indexes": [
+        141
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000107",
+      "event_title": "加州拟立法赋予消费者与人类对话的权利",
+      "event_reason": "单独事件，关于消费者权益与技术监管的立法动态。",
+      "article_indexes": [
+        142
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000108",
+      "event_title": "妇女利用涂色书应对阿米什人麻疹问题",
+      "event_reason": "单独事件，关于公共卫生创新方法的报道。",
+      "article_indexes": [
+        143
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000109",
+      "event_title": "小镇救护服务依赖70岁以上的‘午夜骑手’",
+      "event_reason": "单独事件，关于地方社区医疗资源的社会观察。",
+      "article_indexes": [
+        144
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000110",
+      "event_title": "公羊队四分卫Stetson Bennett IV因违反物质政策被禁赛",
+      "event_reason": "单独事件，NFL球员纪律处罚新闻。",
+      "article_indexes": [
+        145
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000111",
+      "event_title": "芝加哥市长因被指反犹太言论遭强烈反对",
+      "event_reason": "单独事件，关于政治人物言论争议的新闻。",
+      "article_indexes": [
+        146
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000112",
+      "event_title": "拜登政府允许被驱逐Uber司机在青少年袭击指控前飞回美国",
+      "event_reason": "单独事件，关于移民执法与个人犯罪的司法争议。",
+      "article_indexes": [
+        147
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000113",
+      "event_title": "牛仔队球星George Pickens因违反媒体政策被罚款10万美元",
+      "event_reason": "单独事件，NFL球员纪律处罚新闻。",
+      "article_indexes": [
+        148
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000114",
+      "event_title": "桑托斯门将迪热内斯在巴西船难中失踪",
+      "event_reason": "单独事件，体育界人物遭遇意外事故的新闻。",
+      "article_indexes": [
+        149
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000115",
+      "event_title": "Stephen A Smith批评Michelle Obama指导黑人选民投票",
+      "event_reason": "单独事件，媒体人物之间的政治观点冲突。",
+      "article_indexes": [
+        150
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000118",
+      "event_title": "大学篮球队更换阿迪达斯用球",
+      "event_reason": "单一事件，涉及大学篮球队因主场连胜更换篮球",
+      "article_indexes": [
+        151
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000117",
+      "event_title": "美国对古巴行动及沟通",
+      "event_reason": "两篇均涉及美国政府对古巴的军事/外交紧张局势下的秘密沟通与国会通报",
+      "article_indexes": [
+        152,
+        171
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000119",
+      "event_title": "厄瓜多尔军用飞机撞击建筑物",
+      "event_reason": "单一事件，厄瓜多尔机场附近的军用飞机事故",
+      "article_indexes": [
+        153
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000116",
+      "event_title": "Rose Parade延迟",
+      "event_reason": "两篇报道均涉及罗斯碗游行因风暴/洪水而首次推迟的具体事件",
+      "article_indexes": [
+        154,
+        170
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000120",
+      "event_title": "民主党对Fetterman委员会任命的争议",
+      "event_reason": "单一事件，关于参议院外交关系委员会任命的政治冲突",
+      "article_indexes": [
+        155
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000121",
+      "event_title": "Jets四分卫Geno Smith指控Patriots防守球员",
+      "event_reason": "单一事件，NFL球员赛后争议",
+      "article_indexes": [
+        156
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000122",
+      "event_title": "台军F-16在亚利桑那州坠毁",
+      "event_reason": "单一事件，台湾空军飞机在地面事故中起火",
+      "article_indexes": [
+        157
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000123",
+      "event_title": "Bijan Robinson承诺第17周复出",
+      "event_reason": "单一事件，NFL球员回归计划",
+      "article_indexes": [
+        158
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000124",
+      "event_title": "特朗普移民政策及其法律影响",
+      "event_reason": "单一事件，关于特朗普移民行动的法律与政策分析",
+      "article_indexes": [
+        159
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000125",
+      "event_title": "NYC LGBTQ酒吧因播出哈利波特道歉",
+      "event_reason": "单一事件，酒吧因播出特定内容引发的争议与道歉",
+      "article_indexes": [
+        160
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000126",
+      "event_title": "俄勒冈州四分卫Dylan Raiola进入转会门户",
+      "event_reason": "单一事件，大学橄榄球球员转会动态",
+      "article_indexes": [
+        161
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000127",
+      "event_title": "特朗普在Mar-a-Lago举行伊朗国家安全会议",
+      "event_reason": "单一事件，关于伊朗问题的国家安全会议",
+      "article_indexes": [
+        162
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000128",
+      "event_title": "德州危险材料火灾引发疏散",
+      "event_reason": "单一事件，德州火灾导致的紧急疏散",
+      "article_indexes": [
+        163
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000129",
+      "event_title": "Shedeur Sanders责骂记者",
+      "event_reason": "单一事件，NFL球员与媒体的冲突",
+      "article_indexes": [
+        164
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000130",
+      "event_title": "底特律赔偿计划向非裔美国人发放现金",
+      "event_reason": "单一事件，地方性赔偿政策新闻",
+      "article_indexes": [
+        165
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000131",
+      "event_title": "Bucky Irving否认转会传闻",
+      "event_reason": "单一事件，NFL球员对转会谣言的回应",
+      "article_indexes": [
+        166
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000132",
+      "event_title": "Lightning队停发Nikita Kucherov工资",
+      "event_reason": "单一事件，NHL球员薪资争议",
+      "article_indexes": [
+        167
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000133",
+      "event_title": "NFL处罚Packers球员Zaire Franklin",
+      "event_reason": "单一事件，NFL对Packers球员Zaire Franklin的处罚",
+      "article_indexes": [
+        168
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000134",
+      "event_title": "LeBron James第24赛季生日庆祝",
+      "event_reason": "单一事件，NBA球星生日与赛季里程碑",
+      "article_indexes": [
+        169
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000135",
+      "event_title": "俄罗斯新年停火前对乌大规模袭击及第二次48小时停火生效",
+      "event_reason": "两个Cluster描述了同一正在持续发展的俄乌冲突事件链。Cluster 15 提到'新年停火前'的大规模袭击，Cluster 24 提到'第二次48小时停火生效'。这是同一时间窗口（2026-12-31）内紧密相关的军事行动与停火状态变化，属于同一具体现实事件的连续发展。",
+      "article_indexes": [
+        172,
+        184,
+        193
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000136",
+      "event_title": "2027年健身目标皮拉提斯视频",
+      "event_reason": "单一事件，健身内容视频",
+      "article_indexes": [
+        173
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000137",
+      "event_title": "男孩与救他的消防员重聚",
+      "event_reason": "单一事件，布鲁克林建筑坍塌救援后续",
+      "article_indexes": [
+        174
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000138",
+      "event_title": "Rob Gronkowski新年夜节目预告",
+      "event_reason": "单一事件，娱乐节目预告",
+      "article_indexes": [
+        175
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000139",
+      "event_title": "小河马首次亮相视频",
+      "event_reason": "单一事件，动物视频内容",
+      "article_indexes": [
+        176
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000140",
+      "event_title": "家庭昆虫研究视频",
+      "event_reason": "单一事件，科学研究视频",
+      "article_indexes": [
+        177
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000141",
+      "event_title": "罗切斯特火车汽车险情视频",
+      "event_reason": "单一事件，交通事故视频",
+      "article_indexes": [
+        178
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000142",
+      "event_title": "2027年潜在威胁漫画",
+      "event_reason": "单一事件，漫画内容",
+      "article_indexes": [
+        179
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000143",
+      "event_title": "2026英国新年授勋名单公布及相关人物报道",
+      "event_reason": "Cluster 14和Cluster 22均报道同一具体现实事件：英国2026年新年授勋（New Year Honours）。Cluster 22是综合性名单公布事件，包含多位受勋者；Cluster 14是其中一位受勋者（推动在线安全改革的母亲）的独立报道。二者属于同一制度、同一时间周期、同一名单的不同报道维度，符合'同一具体现实事件'标准，故合并。",
+      "article_indexes": [
+        180,
+        189,
+        190,
+        191,
+        192
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000146",
+      "event_title": "风暴Eric威胁新年当日降雪",
+      "event_reason": "报道风暴Eric可能在新年假期带来降雪及寒冷健康警报",
+      "article_indexes": [
+        181
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000147",
+      "event_title": "恐怖住宅幸存狗狗获新家",
+      "event_reason": "报道在一栋被形容为“恐怖”的房屋中幸存的狗最终找到爱心家庭",
+      "article_indexes": [
+        182
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000148",
+      "event_title": "英国海岸步道因海蚀面临改道",
+      "event_reason": "报道英国破纪录的海岸步道因与海洋抗争面临重新规划路线",
+      "article_indexes": [
+        183
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000149",
+      "event_title": "古巴总统称不会向帝国下跪",
+      "event_reason": "报道古巴总统迪亚斯-卡内尔关于古巴不会向美国低头的相关言论",
+      "article_indexes": [
+        185
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000150",
+      "event_title": "加州玫瑰游行因风暴首次推迟",
+      "event_reason": "报道因持续风暴，加利福尼亚州玫瑰游行历史上首次被推迟",
+      "article_indexes": [
+        186
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000151",
+      "event_title": "Kering CEO道歉Gucci客户言论",
+      "event_reason": "Cluster 1和Cluster 20均报道开云集团（Kering）CEO因将Gucci客户比作奶牛的言论而道歉的同一具体事件。",
+      "article_indexes": [
+        187,
+        242,
+        253
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000152",
+      "event_title": "鲨鱼咬伤幸存者互助俱乐部",
+      "event_reason": "报道鲨鱼咬伤幸存者组成的互助群体“咬伤俱乐部”",
+      "article_indexes": [
+        188
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000153",
+      "event_title": "食物能否提升情绪",
+      "event_reason": "探讨饮食与情绪改善之间关系的健康资讯",
+      "article_indexes": [
+        194
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000154",
+      "event_title": "Claudia Winkleman谈Traitors节目",
+      "event_reason": "Claudia Winkleman评论节目中普通人与名流在《Traitors》中的区别",
+      "article_indexes": [
+        195
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000155",
+      "event_title": "蒙特利尔画廊推出艺术版Tinder",
+      "event_reason": "报道蒙特利尔一家画廊利用类似Tinder的滑动机制连接收藏家和艺术家",
+      "article_indexes": [
+        196
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000156",
+      "event_title": "报纸头条聚焦冬季停电风险",
+      "event_reason": "汇总分析各大报纸头条，重点关注冬季停电风险和Gromit相关新闻",
+      "article_indexes": [
+        197
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000157",
+      "event_title": "解酒科学家建议饮酒垫底食物",
+      "event_reason": "报道解酒科学家关于饮酒前垫胃食物选择的建议",
+      "article_indexes": [
+        198
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000158",
+      "event_title": "Susan Boyle期待演唱007主题曲",
+      "event_reason": "Susan Boyle表示还有更多计划，希望演唱詹姆斯·邦德主题曲",
+      "article_indexes": [
+        199
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000159",
+      "event_title": "Meta首席AI官因不当言论道歉",
+      "event_reason": "Meta首席AI官就使用种族歧视词汇及称人类“愚蠢”的言论致歉",
+      "article_indexes": [
+        200
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000160",
+      "event_title": "澳大利亚零售商Woolworths与David Jones网络攻击损失",
+      "event_reason": "两个Cluster都涉及澳大利亚零售商（特别是Woolworths）因网络攻击产生的财务影响，属于同一连续事件。",
+      "article_indexes": [
+        201,
+        218
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000161",
+      "event_title": "男子被控杀害伦敦东南母亲",
+      "event_reason": "伦敦东南部一男子因涉嫌杀害其母亲被控谋杀",
+      "article_indexes": [
+        202
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000162",
+      "event_title": "Philomena Lee去世及相关悼念",
+      "event_reason": "Cluster 10关于Judi Dench的悼念和Cluster 29关于其去世的官方报道均属于Philomena Lee逝世这一单一现实事件。",
+      "article_indexes": [
+        203,
+        225
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000163",
+      "event_title": "Reform党拟出售Channel 4资助BBC",
+      "event_reason": "Reform党提出出售Channel 4以帮助资助规模缩减的BBC",
+      "article_indexes": [
+        204
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000164",
+      "event_title": "高层住宅火灾致15人送医",
+      "event_reason": "高层住宅发生火灾，15名伤者被送往医院",
+      "article_indexes": [
+        205
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000165",
+      "event_title": "曼联一月转会期依赖Rashford去留",
+      "event_reason": "分析曼联一月转会议程为何取决于Rashford的未来",
+      "article_indexes": [
+        206
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000166",
+      "event_title": "利物浦关键时刻表现存疑",
+      "event_reason": "评论利物浦在关键时刻（sliding doors moment）的表现及未来期望",
+      "article_indexes": [
+        207
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000167",
+      "event_title": "Dundee球员Ibrox红牌争议",
+      "event_reason": "解析Dundee球员在Ibrox球场遭遇的红牌及其与门将或裁判沟通的争议",
+      "article_indexes": [
+        208
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000168",
+      "event_title": "Arteta排除Lewis-Skelly转会",
+      "event_reason": "Arteta表示Lewis-Skelly是其喜爱的球员，排除其转会可能",
+      "article_indexes": [
+        209
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000169",
+      "event_title": "游泳八强名单确定",
+      "event_reason": "Humphries晋级及Joyce获胜，游泳赛事八强席位全部确定",
+      "article_indexes": [
+        210
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000173",
+      "event_title": "古巴危机及国际应对",
+      "event_reason": "Cluster 10（古巴危机及国际应对）与Cluster 28（US-Cuba relations and impact analysis）均围绕美古关系及古巴地缘政治危机展开，属于同一正在发展的单一现实事件的不同维度报道。",
+      "article_indexes": [
+        211,
+        212,
+        214,
+        215,
+        235,
+        243,
+        244
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000293",
+      "event_title": "Global Temperature Rise due to El Niño",
+      "event_reason": "Article 213 discusses a distinct global climate event involving record-breaking El Niño and rising temperatures, unrelated to the geopolitical Cuba crisis.",
+      "article_indexes": [
+        213
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000303",
+      "event_title": "[Dune: Part Three gets China release despite row over Dalai Lama remarks](#item-tech-news-191) ⭐️ ?/10",
+      "event_reason": "该文章在恢复阶段作为独立事件单元保留。",
+      "article_indexes": [
+        216
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000298",
+      "event_title": "NSW ute driver charged over motorcycle death",
+      "event_reason": "A specific criminal charge against an individual in New South Wales.",
+      "article_indexes": [
+        217
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000249",
+      "event_title": "Australia arts sector alarm on AI copyright",
+      "event_reason": "The article discusses the specific alarm raised by the arts sector regarding government AI copyright plans.",
+      "article_indexes": [
+        219
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000250",
+      "event_title": "Queensland Taser settlement",
+      "event_reason": "The article focuses on a specific legal settlement involving a woman Tasered at high school in Queensland.",
+      "article_indexes": [
+        220
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000251",
+      "event_title": "Sydney weather forecast for New Year",
+      "event_reason": "The article is a weather forecast for Sydney leading up to New Year's Eve.",
+      "article_indexes": [
+        221
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000252",
+      "event_title": "Ukraine attack before ceasefire",
+      "event_reason": "The article reports on a specific missile and drone attack on Ukraine occurring shortly before a ceasefire.",
+      "article_indexes": [
+        222
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000253",
+      "event_title": "Gucci boss controversy",
+      "event_reason": "Both articles cover the same incident involving the Gucci boss's comments about customers and the subsequent PR disaster.",
+      "article_indexes": [
+        223,
+        224
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000202",
+      "event_title": "Aldi Christmas trading results",
+      "event_reason": "报道Aldi在圣诞期间销售额停滞不前，尽管交易笔数创纪录，属于特定零售商的商业数据事件。",
+      "article_indexes": [
+        226
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000203",
+      "event_title": "Trump mulling attacks on Iran",
+      "event_reason": "报道特朗普考虑对伊朗发动新攻击，属于美国外交与军事决策事件。",
+      "article_indexes": [
+        227
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000204",
+      "event_title": "Houthi attacks on Saudi infrastructure",
+      "event_reason": "也门胡塞武装声称攻击了沙特港口、机场和电站，属于也门-沙特冲突升级的具体军事行动。",
+      "article_indexes": [
+        228
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000205",
+      "event_title": "FIFA complaint over Beitar Jerusalem racism",
+      "event_reason": "以色列阿拉伯议员向国际足联投诉比达耶路撒冷俱乐部比赛中的种族主义助威声，属于体育领域的歧视投诉事件。",
+      "article_indexes": [
+        229
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000206",
+      "event_title": "Lebanon video game developers profile",
+      "event_reason": "特写报道黎巴嫩视频游戏开发者试图重塑国家，属于科技行业与黎巴嫩社会经济的文化特写。",
+      "article_indexes": [
+        230
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000207",
+      "event_title": "UK unfair dismissal rights expansion",
+      "event_reason": "数百万英国工人周五起获得更强的不当解雇保护权，属于英国劳动法改革的具体生效事件。",
+      "article_indexes": [
+        231
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000208",
+      "event_title": "IVF success rate study",
+      "event_reason": "英国研究发现黑人和亚裔女性IVF成功率较低，属于特定医学研究的发布事件。",
+      "article_indexes": [
+        232
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000209",
+      "event_title": "UK New Year Honours announcement",
+      "event_reason": "尼克·帕克、萨拉·斯托里和兰多·诺里斯等被提及于新年荣誉名单，属于英国新年授勋公告事件。",
+      "article_indexes": [
+        233
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000210",
+      "event_title": "Scotland Hogmanay snow warning",
+      "event_reason": "英国气象局在苏格兰跨年夜前发布黄色天气警告，涉及降雪，属于特定地区的天气预报事件。",
+      "article_indexes": [
+        234
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000212",
+      "event_title": "Epstein abuse investigation report",
+      "event_reason": "里程碑式报告谴责在爱泼斯坦新墨西哥牧场虐待事件的调查失败，属于爱泼斯坦案相关调查报告的发布。",
+      "article_indexes": [
+        236
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000213",
+      "event_title": "Tech firms fail to block CA youth law",
+      "event_reason": "法官驳回谷歌、Meta和TikTok阻止加州青少年社交媒体法律的请求，属于科技监管领域的法律诉讼事件。",
+      "article_indexes": [
+        237
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000214",
+      "event_title": "Rose Parade postponement due to storm",
+      "event_reason": "由于可能危及生命的风暴，玫瑰游行推迟，属于南加州特定公共活动因天气取消的事件。",
+      "article_indexes": [
+        238
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000215",
+      "event_title": "Route 66 historic designation",
+      "event_reason": "66号公路在其百年之际获得历史指定，属于美国历史文化遗产认定的具体事件。",
+      "article_indexes": [
+        239
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000216",
+      "event_title": "Fed rate hike outlook",
+      "event_reason": "美联储会议纪要显示官员因通胀担忧认为需进一步加息，属于美国货币政策动态事件。",
+      "article_indexes": [
+        240
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000172",
+      "event_title": "US urges encryption upgrades",
+      "event_reason": "Sole article on US urging companies to accelerate encryption upgrades.",
+      "article_indexes": [
+        241
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000175",
+      "event_title": "Copper price jump after Trump tariff",
+      "event_reason": "Sole article about copper prices rising after a new Trump tariff.",
+      "article_indexes": [
+        245
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000176",
+      "event_title": "2026 market review in charts",
+      "event_reason": "Sole article reviewing 2026 markets with charts.",
+      "article_indexes": [
+        246
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000177",
+      "event_title": "Soros family office transfer",
+      "event_reason": "Sole article about George Soros giving Open Society control of his family office.",
+      "article_indexes": [
+        247
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000178",
+      "event_title": "OpenAI Foundation grant milestone",
+      "event_reason": "Sole article about OpenAI Foundation hitting $1bn grant commitment target.",
+      "article_indexes": [
+        248
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000179",
+      "event_title": "US debt crisis and fiscal reform warning",
+      "event_reason": "Sole article on a senator's warning about US debt forcing fiscal reform.",
+      "article_indexes": [
+        249
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000180",
+      "event_title": "Pentagon report on Taiwan assault options",
+      "event_reason": "Sole article on Pentagon statement regarding China's options for Taiwan.",
+      "article_indexes": [
+        250
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000171",
+      "event_title": "NHS use of private ambulance firms",
+      "event_reason": "Both articles address the news that the NHS is using private companies to respond to 999 emergency calls.",
+      "article_indexes": [
+        251,
+        260
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000181",
+      "event_title": "Son charged with mother's murder in London",
+      "event_reason": "Sole article on murder charge in south London.",
+      "article_indexes": [
+        252
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000182",
+      "event_title": "Yorkshire family sentenced for dog hoarding",
+      "event_reason": "Sole article on sentencing for keeping 84 dogs in squalor.",
+      "article_indexes": [
+        254
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000183",
+      "event_title": "Britons risk high energy bills without meter reading",
+      "event_reason": "Sole article on risks of not reading energy meters.",
+      "article_indexes": [
+        255
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000184",
+      "event_title": "Palestine Action ban leads to new groups",
+      "event_reason": "Sole article on new protest groups emerging after Palestine Action ban.",
+      "article_indexes": [
+        256
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000185",
+      "event_title": "Burnham housebuilding policy criticism",
+      "event_reason": "Sole article criticizing Burnham's housebuilding approach.",
+      "article_indexes": [
+        257
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000186",
+      "event_title": "UK social media nostalgia and disinfo",
+      "event_reason": "Sole article on nostalgia networks and UK disinformation.",
+      "article_indexes": [
+        258
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000187",
+      "event_title": "UK economy 2027 charts",
+      "event_reason": "Sole article with charts on UK economy for 2027.",
+      "article_indexes": [
+        259
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000188",
+      "event_title": "Life Raft podcast episode",
+      "event_reason": "Sole article/podcast entry.",
+      "article_indexes": [
+        261
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000189",
+      "event_title": "Warning against unregulated weight-loss drugs",
+      "event_reason": "Sole article warning on buying weight-loss drugs from unregulated sellers.",
+      "article_indexes": [
+        262
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000190",
+      "event_title": "UK cinema box office recovery",
+      "event_reason": "Sole article on UK cinema performance.",
+      "article_indexes": [
+        263
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000191",
+      "event_title": "Bet365 boss lifetime earnings",
+      "event_reason": "Sole article on Bet365 boss's pay and lifetime earnings.",
+      "article_indexes": [
+        264
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000192",
+      "event_title": "Sculpture exhibition on ocean pollution",
+      "event_reason": "Sole article on exhibition highlighting polluted oceans.",
+      "article_indexes": [
+        265
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000193",
+      "event_title": "DJ Russ Winstanley death",
+      "event_reason": "Sole obituary for DJ Russ Winstanley.",
+      "article_indexes": [
+        266
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000194",
+      "event_title": "Oxford museum exhibit revamp",
+      "event_reason": "Sole article on Oxford museum changing exhibits.",
+      "article_indexes": [
+        267
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000195",
+      "event_title": "Alpine skiing World Cup paths",
+      "event_reason": "Sole article on alpine skiing World Cup leaders.",
+      "article_indexes": [
+        268
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000196",
+      "event_title": "Japan 2026 immigration changes review",
+      "event_reason": "Sole article on Japan's immigration changes for foreign residents in 2026.",
+      "article_indexes": [
+        269
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000197",
+      "event_title": "Syrian women survivors fight stigma",
+      "event_reason": "Sole article on Syrian women survivors of prisons fighting stigma.",
+      "article_indexes": [
+        270
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000255",
+      "event_title": "Takaichi military buildup impact",
+      "event_reason": "The article discusses the impact of Takaichi's military buildup on relations with China.",
+      "article_indexes": [
+        271
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000294",
+      "event_title": "Global Year in Review",
+      "event_reason": "Article 272 is a general year-end retrospective covering war, AI, and climate, distinct from specific incident news.",
+      "article_indexes": [
+        272
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000295",
+      "event_title": "Los Angeles Storm Evacuations",
+      "event_reason": "Article 273 describes a specific weather event (El Nino-fed storm) causing evacuations in Los Angeles.",
+      "article_indexes": [
+        273
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000296",
+      "event_title": "Liberal Democracy Commentary",
+      "event_reason": "Article 274 is an opinion piece/commentary on liberal democracy, not a specific news event linked to others.",
+      "article_indexes": [
+        274
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000297",
+      "event_title": "Japan AI Certification Popularity",
+      "event_reason": "Article 275 covers a specific trend regarding generative AI certification tests in Japan, distinct from other articles.",
+      "article_indexes": [
+        275
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000300",
+      "event_title": "AI驱动密码学替换倡议",
+      "event_reason": "文章报道因AI警告而推动全球密码学替换，属科技安全领域独立事件",
+      "article_indexes": [
+        276
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000301",
+      "event_title": "俄乌新年停火开始",
+      "event_reason": "文章报道俄罗斯与乌克兰在新年开始停火，属地缘政治军事独立事件",
+      "article_indexes": [
+        277
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000304",
+      "event_title": "[Cuba vows never to ‘kneel’ before U.S. in wake of airstrike](#item-tech-news-253) ⭐️ ?/10",
+      "event_reason": "该文章在恢复阶段作为独立事件单元保留。",
+      "article_indexes": [
+        278
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000305",
+      "event_title": "[Xi has reasons to wait on Taiwan despite Trump invasion warning](#item-tech-news-254) ⭐️ ?/10",
+      "event_reason": "该文章在恢复阶段作为独立事件单元保留。",
+      "article_indexes": [
+        279
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000256",
+      "event_title": "US strike on Cuban army facility",
+      "event_reason": "Article 280 specifically details a US military strike hitting a Cuban army enterprise facility, distinct from other geopolitical or domestic news.",
+      "article_indexes": [
+        280
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000257",
+      "event_title": "China's measured retaliation over US chip curbs",
+      "event_reason": "Article 281 reports on China's retaliatory measures in response to US semiconductor restrictions, which is a separate trade/tech policy event from Article 280.",
+      "article_indexes": [
+        281
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000258",
+      "event_title": "Arsenal beats Fulham in Premier League",
+      "event_reason": "Article 282 covers a specific football match result between Arsenal and Fulham, unrelated to other political or disaster events.",
+      "article_indexes": [
+        282
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000259",
+      "event_title": "New Mexico Epstein abuse investigation report",
+      "event_reason": "Article 283 discusses a specific report on missed opportunities in investigating abuse in New Mexico, distinct from other articles.",
+      "article_indexes": [
+        283
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000260",
+      "event_title": "NBA and AI integration debate",
+      "event_reason": "Article 284 is an opinion/analysis piece about the NBA's use of AI and its impact on sports, separate from other events.",
+      "article_indexes": [
+        284
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000261",
+      "event_title": "Recovery efforts in quake-hit Wakura Onsen",
+      "event_reason": "Article 285 focuses on recovery efforts following an earthquake in Wakura Onsen, Japan, which is a distinct natural disaster event.",
+      "article_indexes": [
+        285
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000217",
+      "event_title": "Sumitomo Mitsui acquires Yes Bank control",
+      "event_reason": "Specific financial transaction event distinct from general market or currency news.",
+      "article_indexes": [
+        286
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000218",
+      "event_title": "Japan foreign worker language training shortage",
+      "event_reason": "Policy implementation challenge specific to the labor program, distinct from immigration monitoring or other policy issues.",
+      "article_indexes": [
+        287
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000219",
+      "event_title": "Rise in burglaries of vacant homes",
+      "event_reason": "Specific statistical crime trend distinct from other security or political events.",
+      "article_indexes": [
+        288
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000220",
+      "event_title": "Pentagon report on China-Taiwan invasion options",
+      "event_reason": "Specific military capability report distinct from diplomatic threats or other geopolitical news.",
+      "article_indexes": [
+        289
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000221",
+      "event_title": "Yen spike and intervention alert",
+      "event_reason": "Specific currency market movement distinct from the banking acquisition event in C001.",
+      "article_indexes": [
+        290
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000222",
+      "event_title": "Ishikawa liquefaction delays reconstruction",
+      "event_reason": "Specific disaster recovery issue distinct from general earthquake news or other regional events.",
+      "article_indexes": [
+        291
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000223",
+      "event_title": "Annual climate news recap",
+      "event_reason": "Editorial review of climate events, distinct from specific scientific findings or policy changes.",
+      "article_indexes": [
+        292
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000224",
+      "event_title": "Onosato sumo performance analysis",
+      "event_reason": "Specific sports achievement discussion distinct from general sports news.",
+      "article_indexes": [
+        293
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000225",
+      "event_title": "Australian tennis season start",
+      "event_reason": "Specific sports season event distinct from sumo or other sports.",
+      "article_indexes": [
+        294
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000226",
+      "event_title": "Miyazaki governor-elect monitoring proposal",
+      "event_reason": "Specific regional political proposal distinct from national foreign worker policies in C002.",
+      "article_indexes": [
+        295
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000227",
+      "event_title": "North Korea's Kim threat to Japan",
+      "event_reason": "Specific diplomatic and security statement distinct from China-Taiwan military reports in C004.",
+      "article_indexes": [
+        296
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000228",
+      "event_title": "Japan's role in Golan and Nepal",
+      "event_reason": "Opinion piece on diplomatic engagement, distinct from other geopolitical events.",
+      "article_indexes": [
+        297
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000229",
+      "event_title": "YTN shareholder status revocation",
+      "event_reason": "Specific corporate/regulatory event in South Korea distinct from other news.",
+      "article_indexes": [
+        298
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000230",
+      "event_title": "Seoul Level 1 snow response",
+      "event_reason": "Specific weather emergency protocol activation distinct from other events.",
+      "article_indexes": [
+        299
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000231",
+      "event_title": "Consumer price increase 2.7%",
+      "event_reason": "Specific economic indicator release distinct from currency movements in C005.",
+      "article_indexes": [
+        300
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000232",
+      "event_title": "Fuel Prices Slight Decline",
+      "event_reason": "Reports on gas and diesel prices edging down on Thursday.",
+      "article_indexes": [
+        301
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000233",
+      "event_title": "Expansion of Cheonghae Unit Operation Area",
+      "event_reason": "Foreign Ministry clarifies that expanding the Cheonghae Unit's area of operation is not participation in war.",
+      "article_indexes": [
+        302
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000234",
+      "event_title": "KMA Climate Change Impact Analysis",
+      "event_reason": "KMA analysis indicates the nation is experiencing harsher impacts of climate change.",
+      "article_indexes": [
+        303
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000235",
+      "event_title": "Freezing Cold New Year's Eve Weather",
+      "event_reason": "Weather forecast for freezing cold temperatures on New Year's Eve.",
+      "article_indexes": [
+        304
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000236",
+      "event_title": "New Immigration Policy for International Students",
+      "event_reason": "Government announces policy to encourage international students to stay after graduation.",
+      "article_indexes": [
+        305
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000237",
+      "event_title": "KOSPI Year-End Market Decline",
+      "event_reason": "Both articles report on the KOSPI index dropping over 1% (specifically 1.16%) during the final trading days of the year.",
+      "article_indexes": [
+        306,
+        308
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000238",
+      "event_title": "Nomination of Inaugural Head of Indictment Agency",
+      "event_reason": "President Lee nominates the Acting Prosecutor General for the new indictment agency.",
+      "article_indexes": [
+        307
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000239",
+      "event_title": "US Ban on Chinese Car Imports",
+      "event_reason": "Trump signs law banning Chinese car imports in the US at least until 2042.",
+      "article_indexes": [
+        309
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000240",
+      "event_title": "Little Greedy One",
+      "event_reason": "Generic or captioned item with no clear identifiable event context.",
+      "article_indexes": [
+        310
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000241",
+      "event_title": "Iceland Fjord Landscape",
+      "event_reason": "Descriptive caption about Iceland's fjords, not a specific news event.",
+      "article_indexes": [
+        311
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000242",
+      "event_title": "Approaching Sandstorm in China",
+      "event_reason": "Report on an approaching sandstorm in China.",
+      "article_indexes": [
+        312
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000243",
+      "event_title": "Very Smart Dog",
+      "event_reason": "Generic or captioned item with no clear identifiable event context.",
+      "article_indexes": [
+        313
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000244",
+      "event_title": "A Successful Siege",
+      "event_reason": "Generic or captioned item with no clear identifiable event context.",
+      "article_indexes": [
+        314
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000245",
+      "event_title": "Dragon Fruit Growth",
+      "event_reason": "Descriptive caption about how dragon fruit grows, not a specific news event.",
+      "article_indexes": [
+        315
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000262",
+      "event_title": "Baby hippo story",
+      "event_reason": "Article 316 is a brief mention of a baby hippo, likely a light news item or photo caption, unrelated to other clusters.",
+      "article_indexes": [
+        316
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000263",
+      "event_title": "Niagara Falls view",
+      "event_reason": "Article 317 is a description or photo of Niagara Falls, a scenic/travel item, distinct from other news events.",
+      "article_indexes": [
+        317
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000264",
+      "event_title": "比利时与智利联合申办海洋生物多样性协定秘书处",
+      "event_reason": "该新闻单独聚焦于海洋协定秘书处的申办事项，与其他文章内容无直接关联。",
+      "article_indexes": [
+        318
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000265",
+      "event_title": "2026-12-31 综合国际新闻摘要",
+      "event_reason": "该新闻是一篇包含多领域（如反间谍法、人物逝世、贸易禁令等）的综合摘要，属于独立的事件合集。",
+      "article_indexes": [
+        319
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000266",
+      "event_title": "十四届全国人大常委会第七十八次委员长会议",
+      "event_reason": "该新闻报道了全国人大常委会委员长会议的召开及审议情况。",
+      "article_indexes": [
+        320
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000267",
+      "event_title": "2027年经济工作会议：塑造对外开放新格局",
+      "event_reason": "该新闻侧重于探讨如何在中美贸易背景下做好2027年的经济开放工作，具有特定的政策分析属性。",
+      "article_indexes": [
+        321
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000268",
+      "event_title": "上海快递小哥组建“敲门队”探访独居老人",
+      "event_reason": "这是一篇关于上海社区治理创新、快递小哥参与养老服务的社会特写。",
+      "article_indexes": [
+        322
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000269",
+      "event_title": "雄安城市文化广场正式启幕",
+      "event_reason": "该新闻报道了雄安新区首个综合性公共文化设施的落成。",
+      "article_indexes": [
+        323
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000270",
+      "event_title": "人民日报2026年12月31日导读",
+      "event_reason": "这是一篇报纸的导读栏目，不属于具体的新闻事件。",
+      "article_indexes": [
+        324
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000271",
+      "event_title": "中央信访工作法治化相关报道及会议",
+      "event_reason": "Cluster 1是中央信访工作联席会议的召开，Cluster 2是关于该会议主题“信访工作法治化”的独立报道。两者属于同一具体政策议程/会议的不同报道维度，故合并。",
+      "article_indexes": [
+        325,
+        326
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000273",
+      "event_title": "中国家电（海尔）在埃及的市场布局与专家点评",
+      "event_reason": "Cluster 22报道海尔在埃及的具体生产动作，Cluster 23是针对中国家电海外发展的专家点评，两者共同围绕中国家电（特别是海尔）在海外市场（埃及）的具体案例展开，属于同一具体商业事件的不同报道维度（事实与评论），故合并。",
+      "article_indexes": [
+        327,
+        328
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000275",
+      "event_title": "2027年第一批设备更新项目和以旧换新资金下达",
+      "event_reason": "关于国家发改委下达设备更新和以旧换新资金的独立报道",
+      "article_indexes": [
+        329
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000276",
+      "event_title": "全国城市基础设施建设十五五规划发布",
+      "event_reason": "关于住房城乡建设部发布城市基础设施建设规划的独立报道",
+      "article_indexes": [
+        330
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000198",
+      "event_title": "人民日报2026年12月31日版式元数据更新",
+      "event_reason": "Clusters 5, 6, 7, 8 描述了同一份报纸不同版面的版面内容更新，Cluster 11, 15, 19 分别描述了该报特定版面的责编信息。它们共同构成了该报当日的版式及元数据状态，属于同一出版物的连续版面/元数据事件，故合并。",
+      "article_indexes": [
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        363,
+        367,
+        371
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000277",
+      "event_title": "人民币跨境支付系统在莱索托启动",
+      "event_reason": "关于莱索托接入人民币跨境支付系统的独立报道",
+      "article_indexes": [
+        361
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000278",
+      "event_title": "隰县玉露香梨产业报道",
+      "event_reason": "关于山西隰县玉露香梨产业的独立报道",
+      "article_indexes": [
+        362
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000280",
+      "event_title": "伊利发布岁末“家宴”广告",
+      "event_reason": "该文章为伊利在人民日报第15版发布的“家宴”主题商业广告。",
+      "article_indexes": [
+        364
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000281",
+      "event_title": "人民日报报道湖南文旅融合发展成果",
+      "event_reason": "该文章详细报道了湖南省文旅深度融合的发展路径、治理协同及新业态成果。",
+      "article_indexes": [
+        365
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000282",
+      "event_title": "人民日报发布法治头条年终特别报道",
+      "event_reason": "该文章为法治头条年终特别报道，通过多个基层故事展现平安中国建设成果。",
+      "article_indexes": [
+        366
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000284",
+      "event_title": "报道“五四宪法”历史资料陈列馆十周年宣教成果",
+      "event_reason": "该文章聚焦杭州“五四宪法”历史资料陈列馆开馆十年的法治宣传教育成效。",
+      "article_indexes": [
+        368
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000285",
+      "event_title": "人民日报刊发全国人大代表关于“三农”工作的建议",
+      "event_reason": "该文章汇总了4位全国人大代表在乡村治理、农民增收等方面的建议。",
+      "article_indexes": [
+        369
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000286",
+      "event_title": "株洲市出台加强新就业形态劳动者权益保障决定",
+      "event_reason": "该文章报道了株洲市人大常委会通过决定以保障外卖骑手等新就业群体权益。",
+      "article_indexes": [
+        370
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000288",
+      "event_title": "光大银行推进金融“五篇大文章”高质量发展",
+      "event_reason": "该文章详细报道了光大银行在科技、绿色、普惠、养老、数字金融五大领域的具体业务举措与成效。",
+      "article_indexes": [
+        372
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000289",
+      "event_title": "人民日报副刊推出“文艺气象”专版",
+      "event_reason": "该文章为人民日报副刊“文艺气象”系列的编者按，旨在引导读者关注文艺创作者的精耕细作。",
+      "article_indexes": [
+        373
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000290",
+      "event_title": "杨立新撰文讲述北京人艺《茶馆》演出心得",
+      "event_reason": "该文章由北京人艺演员杨立新撰写，具体讲述了其饰演秦二爷角色时对《茶馆》台词与动作的处理细节及传承过程。",
+      "article_indexes": [
+        374
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000291",
+      "event_title": "柯军撰文讲述昆曲演员艺术传承与创造",
+      "event_reason": "该文章由昆曲表演艺术家柯军撰写，具体讲述了其在昆曲传承中打磨林冲、顾炎武等角色的经历与心得。",
+      "article_indexes": [
+        375
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000246",
+      "event_title": "《流浪地球3》制作幕后访谈",
+      "event_reason": "文章由《流浪地球3》监制王红卫撰写，专门讲述该影片的制作过程与理念，属于独立的电影报道事件。",
+      "article_indexes": [
+        376
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000247",
+      "event_title": "上海芭蕾舞团海外巡演回顾",
+      "event_reason": "文章由上海芭蕾舞团艺术总监辛丽丽撰写，主要讲述2026年8月至11月的海外巡演经历及艺术感悟，属于独立的舞蹈艺术报道事件。",
+      "article_indexes": [
+        377
+      ]
+    },
+    {
+      "event_id": "EVT-20261231-000248",
+      "event_title": "河南宝丰马街书会文化传承报道",
+      "event_reason": "文章聚焦于河南宝丰县的马街书会这一非物质文化遗产，采访其保护现状与传承努力，属于独立的民俗文化报道事件。",
+      "article_indexes": [
+        378
+      ]
+    }
+  ],
+  "saved_at": "2026-12-31T13:50:10.313907+08:00"
+}
